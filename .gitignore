@@ -1,0 +1,25 @@
+# Environment
+.env
+infra/.env
+
+# Backend
+backend/server
+
+# Frontend
+frontend/node_modules
+frontend/dist
+
+# OS / editor
+.DS_Store
+*.log
+infra/uploads/
+
+# Editor / FUSE ghost & merge artifacts
+.fuse_hidden*
+*.orig
+*.bak
+*.go.[0-9]*
+Claude outputs/
+
+# Pemasangan mandiri (install.sh)
+infra/standalone/.env

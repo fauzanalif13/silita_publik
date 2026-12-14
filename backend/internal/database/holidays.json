@@ -1,0 +1,50 @@
+{
+  "recurring_libur": [
+    { "md": "01-01", "title": "Tahun Baru Masehi" },
+    { "md": "05-01", "title": "Hari Buruh Internasional" },
+    { "md": "06-01", "title": "Hari Lahir Pancasila" },
+    { "md": "08-17", "title": "Hari Kemerdekaan Republik Indonesia" },
+    { "md": "12-25", "title": "Hari Raya Natal" }
+  ],
+  "recurring_peringatan": [
+    { "md": "01-25", "title": "Hari Gizi Nasional" },
+    { "md": "03-08", "title": "Hari Perempuan Internasional" },
+    { "md": "04-21", "title": "Hari Kartini" },
+    { "md": "04-22", "title": "Hari Bumi" },
+    { "md": "05-02", "title": "Hari Pendidikan Nasional" },
+    { "md": "05-20", "title": "Hari Kebangkitan Nasional" },
+    { "md": "06-05", "title": "Hari Lingkungan Hidup Sedunia" },
+    { "md": "07-23", "title": "Hari Anak Nasional" },
+    { "md": "08-14", "title": "Hari Pramuka" },
+    { "md": "10-01", "title": "Hari Kesaktian Pancasila" },
+    { "md": "10-28", "title": "Hari Sumpah Pemuda" },
+    { "md": "11-10", "title": "Hari Pahlawan" },
+    { "md": "11-12", "title": "Hari Ayah Nasional" },
+    { "md": "11-25", "title": "Hari Guru Nasional" },
+    { "md": "12-22", "title": "Hari Ibu" }
+  ],
+  "dated": {
+    "2026": [
+      { "date": "2026-01-16", "title": "Isra Mikraj Nabi Muhammad SAW" },
+      { "date": "2026-02-16", "title": "Cuti Bersama Tahun Baru Imlek 2577", "cuti": true },
+      { "date": "2026-02-17", "title": "Tahun Baru Imlek 2577 Kongzili" },
+      { "date": "2026-03-18", "title": "Cuti Bersama Hari Suci Nyepi", "cuti": true },
+      { "date": "2026-03-19", "title": "Hari Suci Nyepi (Tahun Baru Saka 1948)" },
+      { "date": "2026-03-20", "title": "Cuti Bersama Idulfitri 1447 H", "cuti": true },
+      { "date": "2026-03-21", "title": "Idulfitri 1447 H (Hari ke-1)" },
+      { "date": "2026-03-22", "title": "Idulfitri 1447 H (Hari ke-2)" },
+      { "date": "2026-03-23", "title": "Cuti Bersama Idulfitri 1447 H", "cuti": true },
+      { "date": "2026-03-24", "title": "Cuti Bersama Idulfitri 1447 H", "cuti": true },
+      { "date": "2026-04-03", "title": "Wafat Yesus Kristus" },
+      { "date": "2026-04-05", "title": "Kebangkitan Yesus Kristus (Paskah)" },
+      { "date": "2026-05-14", "title": "Kenaikan Yesus Kristus" },
+      { "date": "2026-05-15", "title": "Cuti Bersama Kenaikan Yesus Kristus", "cuti": true },
+      { "date": "2026-05-27", "title": "Iduladha 1447 H" },
+      { "date": "2026-05-28", "title": "Cuti Bersama Iduladha 1447 H", "cuti": true },
+      { "date": "2026-05-31", "title": "Hari Raya Waisak 2570 BE" },
+      { "date": "2026-06-16", "title": "Tahun Baru Islam 1448 H (1 Muharram)" },
+      { "date": "2026-08-25", "title": "Maulid Nabi Muhammad SAW" },
+      { "date": "2026-12-24", "title": "Cuti Bersama Kelahiran Yesus Kristus", "cuti": true }
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+# =====================================================================
+# Docker Compose — silita.tamalanreakec.makassarkota.go.id
+# Jalankan dari root repo:
+#   docker compose -f infra/docker-compose.yml --env-file infra/.env up -d --build
+#
+# Routing & TLS ditangani gateway_proxy (tamalanrea-server/infra) yang
+# terhubung ke network eksternal `tamalanrea_network`. Gateway mem-proxy:
+#   /        -> silita_frontend:80
+#   /api/    -> silita_backend:8081
+# (lihat DEPLOY.md untuk snippet gateway).
+#
+# DATABASE (PENTING):
+#   SILITA memakai database PostgreSQL yang SAMA dengan tamalanreakec_web
+#   agar konten CMS (berita, organisasi, dst.) langsung tampil di website
+#   publik. Pastikan container DB tamalanreakec terhubung ke
+#   `tamalanrea_network` (lihat DEPLOY.md), lalu set DB_HOST di infra/.env.
+# =====================================================================
+services:
+  silita_frontend:
+    build:
+      context: ../frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_URL: ${VITE_API_URL:-/api/v1}
+    container_name: silita_frontend
+    restart: unless-stopped
+    depends_on:
+      - silita_backend
+    networks:
+      - tamalanrea_network
+
+  silita_backend:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+    container_name: silita_backend
+    restart: unless-stopped
+    environment:
+      APP_ENV: production
+      PORT: "8081"
+      DB_HOST: ${DB_HOST:-tamalanrea_db}
+      DB_PORT: ${DB_PORT:-5432}
+      DB_USER: ${DB_USER:-postgres}
+      DB_PASSWORD: ${DB_PASSWORD:-postgres}
+      DB_NAME: ${DB_NAME:-publik_db}
+      DB_SSLMODE: disable
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET wajib diisi di infra/.env}
+      SEED_SUPERADMIN_PASSWORD: ${SEED_SUPERADMIN_PASSWORD:-}
+      SEED_ADMINWEB_PASSWORD: ${SEED_ADMINWEB_PASSWORD:-}
+      # Sandi awal akun pegawai baru & hasil reset. Kosong = sandi acak.
+      DEFAULT_EMPLOYEE_PASSWORD: ${DEFAULT_EMPLOYEE_PASSWORD:-}
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-https://silita.tamalanreakec.makassarkota.go.id}
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-https://silita.tamalanreakec.makassarkota.go.id}
+      # Asisten Notifikasi (Srikandi & Lontara+ → WhatsApp). Kosong = tanpa WhatsApp.
+      WA_URL: ${WA_URL:-http://silita_wa:8080}
+      WA_SECRET: ${WA_SECRET:-}
+      # Opsional: nomor WhatsApp khusus JELITA (gateway silita_jelita_wa,
+      # profil "jwa"). Kosong = JELITA memakai nomor Asisten Notifikasi.
+      JELITA_WA_URL: ${JELITA_WA_URL:-}
+      JELITA_WA_SECRET: ${JELITA_WA_SECRET:-}
+      # Kunci enkripsi token Srikandi / sandi Lontara+ / kunci AI. Kosong → turunan JWT_SECRET.
+      ASISTEN_KEY: ${ASISTEN_KEY:-}
+    volumes:
+      # Persisten lintas rebuild: foto struktur organisasi, gambar berita, hero beranda.
+      - ./uploads:/app/uploads
+    networks:
+      - tamalanrea_network
+
+  # Gateway WhatsApp Asisten Notifikasi (folder wa/). Tanpa port publik: hanya
+  # silita_backend yang memanggilnya (Authorization: Bearer WA_SECRET).
+  # Profil "wa": hanya ikut dijalankan bila infra/.env memuat COMPOSE_PROFILES=wa
+  # (beserta WA_SECRET). Tanpa itu, deploy otomatis tetap berjalan seperti biasa.
+  # Sesi WhatsApp tersimpan di volume silita_wa_data — JANGAN dihapus
+  # (`docker compose down -v`), atau nomor harus ditautkan ulang.
+  silita_wa:
+    build:
+      context: ../wa
+      dockerfile: Dockerfile
+    image: silita-wa:local
+    profiles: ["wa"]
+    container_name: silita_wa
+    restart: unless-stopped
+    environment:
+      WA_SECRET: ${WA_SECRET:-} # wajib (min. 16 karakter): openssl rand -hex 24
+      WA_DEVICE_NAME: ${WA_DEVICE_NAME:-SILITA Tamalanrea}
+      # Batas kirim: lampiran (foto/PDF) dihitung sebagai pesan tersendiri.
+      WA_PER_HOUR: ${WA_PER_HOUR:-120}
+      WA_PER_TARGET_HOUR: ${WA_PER_TARGET_HOUR:-40}
+      # Pesan masuk diteruskan ke backend SILITA (Asisten JELITA). Backend
+      # memverifikasi header Authorization dengan WA_SECRET yang sama.
+      WA_WEBHOOK_URL: ${WA_WEBHOOK_URL:-http://silita_backend:8081/api/v1/internal/jelita/wa}
+      WA_WEBHOOK_SECRET: ${WA_SECRET:-}
+      GOMEMLIMIT: 64MiB
+      GOGC: "50"
+      TZ: Asia/Makassar
+    volumes:
+      - silita_wa_data:/data
+    healthcheck:
+      test: ["CMD", "/silita-wa", "health"]
+      interval: 60s
+      timeout: 5s
+      retries: 3
+    deploy:
+      resources:
+        limits:
+          memory: 160M
+    networks:
+      - tamalanrea_network
+
+  # -------------------------------------------------------------------------
+  # Opsional: gateway WhatsApp KHUSUS JELITA (nomor terpisah dari Asisten
+  # Notifikasi). Aktifkan dengan COMPOSE_PROFILES=wa,jwa dan isi JELITA_WA_SECRET
+  # + JELITA_WA_URL=http://silita_jelita_wa:8080 di infra/.env.
+  # Satu container = satu nomor (sesi WhatsApp). Tanpa layanan ini, JELITA &
+  # Asisten Notifikasi berbagi nomor silita_wa.
+  # -------------------------------------------------------------------------
+  silita_jelita_wa:
+    build:
+      context: ../wa
+      dockerfile: Dockerfile
+    image: silita-wa:local
+    profiles: ["jwa"]
+    container_name: silita_jelita_wa
+    restart: unless-stopped
+    environment:
+      WA_SECRET: ${JELITA_WA_SECRET:-}
+      WA_DEVICE_NAME: ${JELITA_WA_DEVICE_NAME:-JELITA Tamalanrea}
+      WA_PER_HOUR: ${JELITA_WA_PER_HOUR:-180}
+      WA_PER_TARGET_HOUR: ${JELITA_WA_PER_TARGET_HOUR:-40}
+      WA_WEBHOOK_URL: ${JELITA_WA_WEBHOOK_URL:-http://silita_backend:8081/api/v1/internal/jelita/wa}
+      WA_WEBHOOK_SECRET: ${JELITA_WA_SECRET:-}
+      GOMEMLIMIT: 64MiB
+      GOGC: "50"
+      TZ: Asia/Makassar
+    volumes:
+      - silita_jelita_wa_data:/data
+    healthcheck:
+      test: ["CMD", "/silita-wa", "health"]
+      interval: 60s
+      timeout: 5s
+      retries: 3
+    deploy:
+      resources:
+        limits:
+          memory: 160M
+    networks:
+      - tamalanrea_network
+
+volumes:
+  silita_wa_data:
+  silita_jelita_wa_data:
+
+networks:
+  tamalanrea_network:
+    external: true

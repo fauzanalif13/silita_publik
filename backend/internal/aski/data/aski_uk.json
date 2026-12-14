@@ -1,0 +1,972 @@
+{
+ "unit": "uk",
+ "nama": "Unit Kearsipan",
+ "judul": "Formulir Audit Sistem Kearsipan Internal Pemerintah Daerah pada Unit Kearsipan",
+ "tahun": 2025,
+ "aspek": [
+  {
+   "kode": "1",
+   "nama": "ASPEK PENGELOLAAN ARSIP DINAMIS",
+   "bobot": 0.6,
+   "sub": [
+    {
+     "kode": "1.1",
+     "nama": "SUB-ASPEK PENGENDALIAN NASKAH DINAS",
+     "bobot": 0.1,
+     "bobot_elektronik": 0.1,
+     "bagian": [
+      {
+       "kode": "",
+       "nama": "",
+       "media": "umum",
+       "pernyataan": [
+        {
+         "kode": "1.1.1",
+         "no": 1,
+         "teks": "Pengendalian naskah dinas masuk",
+         "definisi": "Penerimaan naskah dinas dianggap sah apabila diterima oleh petugas atau pihak yang berhak menerima di unit kearsipan\nBukti dukung berupa dokumentasi yang menunjukkan penerimaan naskah dinas masuk oleh unit kearsipan.\n\npada kegiatan ini belum dilaksanakan pencatatan naskah dinas masuk.\n\nPada tahap penerimaan, Naskah Dinas masuk yang diterima dalam sampul tertutup dikelompokkan berdasarkan kategori klasifikasi keamanan: sangat rahasia (SR), rahasia (R), terbatas (T), biasa (B).",
+         "dasar_hukum": "1. Peraturan Arsip Nasional Republik Indonesia Nomor 5 Tahun 2021 Tentang Pedoman Umum Tata Naskah Dinas\n2. Peraturan terkait Penyelenggaraan Kearsipan, Pengelolaan Arsip Dinamis, dan Tata Naskah Dinas yang berlaku di masing-masing instansi.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan pengendalian naskah dinas masuk",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah melaksanakan 1 kegiatan pengendalian naskah dinas masuk",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah melaksanakan 2 kegiatan pengendalian naskah dinas masuk",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah melaksanakan 3 kegiatan pengendalian naskah dinas masuk",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah melaksanakan seluruh kegiatan pengendalian naskah dinas.",
+           "keterangan": "LIHAT KRITERIA"
+          }
+         ]
+        },
+        {
+         "kode": "1.1.2",
+         "no": 2,
+         "teks": "Pengendalian naskah dinas keluar",
+         "definisi": "Bukti dukung berupa dokumentasi yang menunjukkan pencatatan/registrasi naskah dinas keluar oleh unit kearsipan. Contoh: Sarana pengendalian naskah dinas, berupa: buka agenda naskah dinas keluar, dan agenda elektronik.\n\nPencatatan/Registrasi paling sedikit memuat:\na. nomor urut;\nb. tanggal naskah dinas;\nc. nomor Naskah Dinas;\nd. tujuan Naskah Dinas;\ne. isi ringkas Naskah Dinas;\nf. unit kerja yang membuat surat; dan\ng. keterangan.",
+         "dasar_hukum": "1. Peraturan Arsip Nasional Republik Indonesia Nomor 5 Tahun 2021 Tentang Pedoman Umum Tata Naskah Dinas\n2. Peraturan terkait Penyelenggaraan Kearsipan, Pengelolaan Arsip Dinamis, dan Tata Naskah Dinas yang berlaku di masing-masing instansi.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan pengendalian naskah dinas keluar",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah melaksanakan 1 kegiatan pengendalian naskah dinas keluar",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah melaksanakan 2 kegiatan pengendalian naskah dinas keluar",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah melaksanakan 3 kegiatan pengendalian naskah dinas.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah melaksanakan seluruh kegiatan pengendalian naskah dinas.",
+           "keterangan": "LIHAT KRITERIA"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kode": "1.2",
+     "nama": "SUB-ASPEK PENGGUNAAN",
+     "bobot": 0.25,
+     "bobot_elektronik": 0.25,
+     "bagian": [
+      {
+       "kode": "",
+       "nama": "",
+       "media": "umum",
+       "pernyataan": [
+        {
+         "kode": "1.2.1",
+         "no": 1,
+         "teks": "Unit kearsipan melayankan arsip inaktif berdasarkan Sistem Klasifikasi Keamanan dan Akses Arsip Dinamis (SKKAAD).",
+         "definisi": "Bukti dukung yang disampaikan berupa:\n1. \"Daftar Arsip Inaktif\" yang disusun berdasarkan daftar arsip yang dipindahkan dari unit pengolah.\n2. Sarana pencatatan layanan arsip dapat berupa out indicator untuk mengganti arsip yang sedang dipinjam dan Buku pencatatan baik secara secara manual maupun formulir daring (contoh: Google Form, Zoho Form, dsb.).\n\nApabila tidak terdapat kolom Klasifikasi Keamanan, untuk melihat layanan arsip berdasarkan SKKAAD dapat dilakukan pengambilan sampel layanan arsip dan membandingkan secara manual dengan kebijakan SKKAAD yang berlaku.\n\nPelayanan dilihat pada saat masa audit. (Contoh: Pengawasan internal dilaksanakan tahun 2026, maka masa audit/arsip yang dijadikan bukti dukung adalah arsip yang dilayankan pada kurun waktu tahun 2025).",
+         "dasar_hukum": "1. Lampiran Bab I, Peraturan Kepala ANRI Nomor 37 Tahun 2016 tentang Pedoman Penyusutan Arsip. Penyeleksian Arsip Inaktif dilakukan melalui JRA dengan cara melihat pada\nkolom retensi aktif. Dalam hal retensi aktifnya telah habis atau terlampaui, maka arsip tersebut telah memasuki masa inaktif atau frekuensi penggunaan arsip yang telah menurun (ditandai dengan penggunaan kurang dari 5 (lima) kali dalam setahun).\n2. SKKAAD yang berlaku di masing-masing instansi.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum terdapat daftar arsip inaktif untuk kegiatan layanan arsip inaktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Terdapat daftar arsip inaktif untuk kegiatan layanan arsip inaktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Terdapat daftar arsip inaktif untuk kegiatan layanan arsip inaktif berdasarkan SKKAAD.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Terdapat daftar arsip inaktif untuk kegiatan layanan arsip inaktif berdasarkan SKKAAD dan sarana pencatatan layanan arsip yang tersedia, dengan frekuensi penggunaan kurang dari 3 (tiga) pengguna dalam kurun satu tahun terakhir.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Terdapat daftar arsip inaktif untuk kegiatan layanan arsip inaktif berdasarkan SKKAAD dan melaksanakan layanan yang dicatat pada sarana pencatatan layanan arsip yang tersedia, minimal terhadap 3 (tiga) pengguna dalam kurun waktu satu tahun terakhir.",
+           "keterangan": ""
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kode": "1.3",
+     "nama": "SUB-ASPEK PEMELIHARAAN",
+     "bobot": 0.35,
+     "bobot_elektronik": 0.35,
+     "bagian": [
+      {
+       "kode": "",
+       "nama": "",
+       "media": "umum",
+       "pernyataan": [
+        {
+         "kode": "1.3.1",
+         "no": 1,
+         "teks": "Unit Kearsipan melaksanakan penataan arsip inaktif.",
+         "definisi": "Asas asal usul adalah asas yang dilakukan untuk menjaga arsip tetap terkelola dalam satu kesatuan pencipta arsip (provenance), tidak dicampur dengan arsip yang berasal dari pencipta arsip lain, sehingga arsip dapat melekat pada konteks penciptaannya.\n\nAsas aturan asli adalah asas yang dilakukan untuk menjaga arsip tetap ditata sesuai dengan pengaturan aslinya (original order) atau sesuai dengan pengaturan ketika arsip masih digunakan untuk pelaksanaan kegiatan pencipta arsip.\n\nCara menghitung atau menentukan presentase arsip inaktif yg sudah dikelola sesuai dengan prinsip asal usul dan aturan asli adalah dengan cara melihat penataan arsip inaktif pada saat visitasi/verifikasi lapangan secara langsung.\n\nBukti dukung berupa video penataan arsip inaktif terhadap arsip inaktif yang di kelola UK II.",
+         "dasar_hukum": "Penjelasan Pasal 44 ayat (1) Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan.\n\nPasal 44 ayat (4) Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan dielaskan bahwa\n\"Penataan arsip inaktif dan pembuatan daftar arsip inaktif menjadi tanggung jawab kepala unit kearsipan\".",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan penataan arsip inaktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Melaksanakan pengaturan fisik arsip inaktif, tetapi belum sesuai dengan prinsip asas usul dan aturan asli.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Melaksanakan pengaturan fisik arsip inaktif sesuai dengan prinsip asal usul dan aturan asli lebih dari 0% sd 70%.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Melaksanakan pengaturan fisik arsip inaktif yang dikelola sesuai dengan prinsip asal usul dan aturan asli lebih dari 70% sd 90%.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Melaksanakan pengaturan fisik arsip inaktif yang dikelola sesuai dengan prinsip asal usul dan aturan asli lebih dari 90 sd 100%.",
+           "keterangan": ""
+          }
+         ]
+        },
+        {
+         "kode": "1.3.2",
+         "no": 2,
+         "teks": "Unit Kearsipan menjamin ketersediaan akses arsip yang dikelola melalui penyusunan daftar arsip inaktif.",
+         "definisi": "Bukti dukung yang diperlukan berupa \"Daftar arsip inaktif yang telah disusun oleh Unit Kearsipan sebagai bukti melakukan pengolahan arsip\".\n\nPopulasi penilaian berasal dari jumlah UP yang sudah melakukan pemindahan arsip ke UK saja (bukan total keseluruhan UP).\n\nContoh: Perangkat daerah memiliki 5 unit pengolah dan baru 3 unit pengolah yang melakukan pemindahan arsip ke UK. Dari 5 UP tersebut, UK baru menyusun Daftar Arsip Inaktif terhadap 2 UP saja. Maka penghitungannya: 2/3 X 100%= 66,67% (pilihan pada jawaban \"C\").\n\nKurun waktu penilaian adalah kegiatan pemindahan arsip inaktif yang dilakukan dalam waktu 5 (lima) tahun terakhir dari masa audit.\nMisal tahun pengawasan tahun 2026 maka kurun waktu penilaian adalah tahun 2021-2025.",
+         "dasar_hukum": "Pasal 44 ayat (4) Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan dielaskan bahwa\n\"Penataan arsip inaktif dan pembuatan daftar arsip inaktif menjadi tanggung jawab kepala unit kearsipan\".",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum menyusun daftar arsip inaktif terhadap arsip inaktif yang dipindahkan.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah menyusun daftar arsip inaktif terhadap lebih dari 0% s.d. 50% arsip inaktif yang telah dipindahkan.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah menyusun daftar arsip inaktif terhadap lebih dari 50% s.d. 70% arsip inaktif yang telah dipindahkan.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah menyusun daftar arsip inaktif terhadap lebih dari 70% s.d. 90% arsip inaktif yang telah dipindahkan.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah menyusun daftar arsip inaktif terhadap lebih dari 90% s.d. 100% arsip inaktif yang telah dipindahkan.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          }
+         ]
+        },
+        {
+         "kode": "1.3.3",
+         "no": 3,
+         "teks": "Persentase daftar arsip inaktif yang disusun sesuai dengan ketentuan.",
+         "definisi": "Daftar arsip inaktif sekurang-kurangnya memuat ketentuan:\n1. Pencipta Arsip\n2. Unit Pengolah\n3. Nomor Arsip\n4. Kode Klasifikasi\n5. Uraian Informasi Arsip\n6. Kurun Waktu\n7. Jumlah\n8. Keterangan\n\n1. Populasi penghitungan berasal dari jumlah Daftar Arsip Inaktif yang telah disusun;\n2. Bukti dukung yang diperlukan berupa daftar arsip inaktif yang telah disusun berdasarkan arsip hasil pemindahan dari unit pengolah dalam kurun waktu dua tahun terakhir.\n\nContoh : Unit Kearsipan perangkat daerah telah menyusun 5 Daftar Arsip Inaktif dan berdasarkan hasil verifikasi terdapat 4 Daftar Arsip Inaktif telah memenuhi ketentuan. Maka penghitungannya: 4/5 X 100%= 80.00% (pilihan pada jawaban \"D\").",
+         "dasar_hukum": "Pasal 44 Ayat (3) Peraturan Pemerintah Republik Indonesia Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 tentang Kearsipan",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum terdapat daftar arsip inaktif yang sesuai ketentuan",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah terdapat lebih dari 0% s.d. 50% daftar arsip inaktif sesuai ketentuan.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah terdapat lebih dari 50% s.d. 70% daftar arsip inaktif sesuai ketentuan.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah terdapat lebih dari 70% s.d. 90% daftar arsip inaktif sesuai ketentuan.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah terdapat lebih dari 90% s.d. 100% daftar arsip inaktif sesuai ketentuan.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          }
+         ]
+        },
+        {
+         "kode": "1.3.4",
+         "no": 4,
+         "teks": "Arsip yang disimpan oleh unit kearsipan tidak melewati retensi arsip inaktif sesuai Jadwal Retensi Arsip (JRA).",
+         "definisi": "Bukti dukung yang disampaikan berupa \"Daftar Arsip Inaktif\" sebagai hasil pengolahan unit kearsipan.\n\nPanduan perhitungan tahun:\na. Akhir retensi inaktif lebih dari 5 tahun: masa audit tahun 2025, masih ditemukan arsip dengan retensi inaktif yang habis tahun 2019, 2018 dst tetapi belum disusutkan.\nb. Akhir retensi arsip inaktif sampai dengan 5 tahun: masa audit tahun 2025, masih ditemukan arsip dengan retensi inaktif habis tahun 2021,2020.\nc. Akhir retensi arsip inaktif sampai dengan 3 tahun: masa audit tahun 2025, masih ditemukan arsip dengan retensi inaktif habis tahun 2023, 2022.\nd. Akhir retensi arsip inaktif sampai dengan 1 tahun: masa audit tahun 2025, masih ditemukan arsip dengan retensi inaktif habis tahun 2024.\n\nApabila pemerintah daerah belum memiliki JRA/baru memiliki sebagian JRA, maka retensi dihitung dengan mengambil sampel arsip dari daftar arsip inaktif lalu menyandingkannya dengan pedoman retensi arsip masing-masing urusan.",
+         "dasar_hukum": "JRA yang berlaku di masing-masing instansi.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Terdapat arsip yang disimpan dengan akhir retensi inaktif lebih dari 5 tahun dari masa audit.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Terdapat arsip yang disimpan dengan akhir retensi aktif sampai dengan 5 tahun dari masa audit.",
+           "keterangan": "LIHAT PANDUAN PERHITUNGAN"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Terdapat arsip yang disimpan dengan akhir retensi inaktif sampai dengan 3 tahun dari masa audit.",
+           "keterangan": "LIHAT PANDUAN PERHITUNGAN"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Terdapat arsip yang disimpan dengan akhir retensi inaktif sampai dengan 1 tahun dari masa audit.",
+           "keterangan": "LIHAT PANDUAN PERHITUNGAN"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Terdapat arsip yang disimpan dengan akhir retensi inaktif tidak melebihi masa audit.",
+           "keterangan": "LIHAT PANDUAN PERHITUNGAN"
+          }
+         ]
+        },
+        {
+         "kode": "1.3.5",
+         "no": 5,
+         "teks": "Penyimpanan arsip inaktif menggunakan sarana penyimpanan yang sesuai dengan bentuk dan media.",
+         "definisi": "Sarana penyimpanan arsip berdasarkan media arsip:\n1. Untuk arsip kertas menggunakan (folder, disimpan dalam boks, dan diletakkan rak baja anti karat.\n2. Untuk foto digunakan amplop sebagai sarana penyimpanannya dan diletakkan pada rak baja.\n3. Untuk arsip kartografi dan kearsitekturan menggunakan laci (horizontal filling), yaitu rak yang cara penyimpanannya secara mendatar atau dengan menggunakan tabung silinder.\n4. Untuk film digunakan can sebagai sarana penyimpanannya dan diletakkan pada rak baja.\n5. Untuk arsip rekaman suara/kaset dan video dalam CD menggunakan rak yang tidak mengandung magnet.\n\nBUKTI DUKUNG:\n1. Menggunakan dokumentasi berupa video.",
+         "dasar_hukum": "1. Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan, Penjelasan Pasal 43 ayat (2).\n2. Peraturan Kepala Nomor 16 tahun 2012 tentang Pedoman Pengelolaan Arsip Kartografi dan Kearsitekturan.\n3. Keputusan Kepala ANRI Nomor 12 Tahun 2000 tentang Standar Penyimpanan Fisik Arsip Inaktif.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan penyimpanan arsip inaktif sesuai dengan bentuk dan media.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah menyimpan lebih dari 0% s.d. 30% arsip inaktif menggunakan sarana penyimpanan yang sesuai dengan bentuk dan media.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah menyimpan lebih dari 30% s.d. 60% arsip inaktif menggunakan sarana penyimpanan yang sesuai dengan bentuk dan media.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah menyimpan lebih dari 60% s.d. kurang dari 100% arsip inaktif menggunakan sarana penyimpanan yang sesuai dengan bentuk dan media.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah menyimpan seluruh arsip inaktif menggunakan sarana penyimpanan yang sesuai dengan bentuk dan media.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          }
+         ]
+        },
+        {
+         "kode": "1.3.6",
+         "no": 6,
+         "teks": "Unit Kearsipan melaksanakan alih media arsip inaktif sesuai dengan prioritas (berpotensi permananen berdasarkan JRA yang berlaku) dan ketentuan.",
+         "definisi": "Pembuktian dapat dilaksanakan pada saat verifikasi lapangan dengan melihat arsip yang tercantum pada daftar arsip inaktif hasil alih media disimpan oleh unit kearsipan.",
+         "dasar_hukum": "Pasal 49 ayat (4) Peraturan Pemerintah Nomor 28 tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan.\n\nKebijakan Alih Media yang berlaku di Pemerintah Daerah.",
+         "prasyarat": "Terdapat arsip inaktif berpotensi permanen berdasarkan JRA yang berlaku.",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan alih media arsip inaktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah merencanakan kegiatan alih media arsip inaktif.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah melaksanakan alih media arsip inaktif dengan memenuhi 1 s.d. 2 kriteria.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah melaksanakan alih media arsip inaktif dengan memenuhi 3 s.d. 4 kriteria.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah melaksanakan alih media arsip inaktif dengan memenuhi seluruh kriteria.",
+           "keterangan": "LIHAT KRITERIA"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kode": "1.4",
+     "nama": "SUB-ASPEK PENYUSUTAN",
+     "bobot": 0.3,
+     "bobot_elektronik": 0.3,
+     "bagian": [
+      {
+       "kode": "",
+       "nama": "",
+       "media": "umum",
+       "pernyataan": [
+        {
+         "kode": "1.4.1",
+         "no": 1,
+         "teks": "Unit pengolah yang sudah memindahkan arsip inaktif dengan retensi dibawah 10 (sepuluh) tahun ke unit kearsipan.",
+         "definisi": "Pemindahan arsip dilaksanakan oleh unit pengolah terhadap arsip yang telah habis retensi aktifnya dan harus dilakukan sesuai dengan prosedur yang berlaku, dibuktikan dengan berita acara pemindahan arsip inaktif dan daftar arsip inaktif yang dipindahkan.\n\nKurun waktu penilaian adalah kegiatan pemindahan arsip inaktif yang dilakukan dalam waktu 4 (empat) tahun terakhir dari tahun pengawasan.",
+         "dasar_hukum": "Pasal 60 huruf (a) Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan dijelaskan bahwa \"pemindahan arsip inaktif yang memiliki retensi di bawah 10 (sepuluh) tahun dilakukan dari unit pengolah ke unit kearsipan di lingkungan satuan kerja pemerintah daerah atau penyelenggara pemerintahan daerah provinsi\".",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum terdapat Unit Pengolah yang melaksanakan pemindahan arsip inaktif ke Unit Kearsipan.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Terdapat lebih dari 0% s.d. 40% Unit Pengolah yang melaksanakan pemindahan arsip inaktif ke Unit Kearsipan.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Terdapat lebih dari 40% s.d. 60% Unit Pengolah yang melaksanakan pemindahan arsip inaktif ke Unit Kearsipan.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Terdapat lebih dari 60% s.d. kurang dari 100% Unit Pengolah yang melaksanakan pemindahan arsip inaktif ke Unit Kearsipan.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Seluruh Unit Pengolah telah melaksanakan pemindahan arsip inaktif ke Unit Kearsipan.",
+           "keterangan": ""
+          }
+         ]
+        },
+        {
+         "kode": "1.4.2",
+         "no": 2,
+         "teks": "Unit Kearsipan perangkat daerah melaksanakan pemindahan arsip inaktif sekurang-kurangnya 10 (sepuluh) tahun ke unit kearsipan I pemerintah daerah.",
+         "definisi": "",
+         "dasar_hukum": "",
+         "prasyarat": "Terdapat arsip inaktif yang memiliki retensi sekurang-kurangnya 10 tahun sesuai dengan JRA.",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan pemindahan arsip inaktif dengan retensi sekurang-kurangnya 10 tahun ke Unit Kearsipan I.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah melaksanakan identifikasi arsip inaktif dengan retensi sekurang-kurangnya 10 tahun ke Unit Kearsipan I.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah melaksanakan penyusunan daftar arsip inaktif dengan retensi sekurang-kurangnya 10 tahun.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah melaksanakan pemindahan arsip inaktif dengan retensi sekurang-kurangnya 10 tahun sebanyak 1 kali dalam kurun waktu 5 tahun terakhir.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah melaksanakan pemindahan arsip inaktif dengan retensi sekurang-kurangnya 10 tahun sebanyak 2 kali atau lebih dalam kurun waktu 5 tahun terakhir.",
+           "keterangan": ""
+          }
+         ]
+        },
+        {
+         "kode": "1.4.3",
+         "no": 3,
+         "teks": "Unit Kearsipan II perangkat daerah melaksakan pemusnahan arsip inaktif dengan retensi dibawah 10 (sepuluh) tahun sesuai dengan prosedur dalam kurun waktu 5 (lima) tahun terakhir dari masa audit.",
+         "definisi": "Apabila telah melaksanakan pemusnahan, tetapi tidak memenuhi seluruh kriteria, maka dinilai belum melaksanakan pemusnahan arsip sesuai prosedur sehingga tidak diperhitungkan dalam penilaian.\n\nPemusnahan arsip dilaksanakan terhadap arsip yang memiliki retensi di bawah 10 tahun dan telah habis retensinya serta berketerangan dimusnahkan berdasarkan jadwal retensi arsip.\n\nKurun waktu penilaian adalah kegiatan pemusnahan arsip yang dilakukan dalam waktu 5 (lima) tahun terakhir dari masa audit.",
+         "dasar_hukum": "Pasal 65 dan Pasal 66 Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan.\n\nPasal 78 Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan pemusnahan arsip inaktif",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah merencanakan pemusnahan arsip inaktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Sedang dalam proses pemusnahan arsip inaktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah melaksanakan pemusnahan arsip inaktif sebanyak 1 kali dalam kurun waktu 5 (lima) tahun terakhir sesuai prosedur.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah melaksanakan pemusnahan arsip inaktif sebanyak 2 kali dalam kurun waktu 5 (lima) tahun terakhir sesuai prosedur.",
+           "keterangan": "LIHAT KRITERIA"
+          }
+         ]
+        },
+        {
+         "kode": "1.4.4",
+         "no": 4,
+         "teks": "Unit Kearsipan II perangkat daerah melaksanakan penyerahan arsip statis ke Lembaga Kearsipan Daerah sesuai dengan prosedur dalam kurun waktu 5 (lima) tahun terakhir.",
+         "definisi": "Kurun waktu penilaian adalah kegiatan penyerahan arsip yang dilakukan dalam waktu 5 (lima) tahun terakhir dari masa audit.\n\n(Khusus bagi Perangkat Daerah yang dibentuk kurang dari 5 (lima) tahun yang menyerahkan arsip statis sebanyak 2 (dua) kali sesuai ketentuan dapat dianggap setara dengan pilihan jawaban e).\n\nArsip statis yang diserahkan oleh Unit Kearsipan pada Organisasi Perangkat Daerah (OPD) atau sebutan lain kepada lembaga kearsipan daerah merupakan arsip yang autentik, terpercaya, utuh, dan dapat digunakan, atau dalam hal arsip statis yang diserahkan tidak autentik maka Organisasi Perangkat Daerah (OPD) atau sebutan lain yang menyerahkan arsip statis telah melakukan autentikasi terhadap arsip yang diserahkan.",
+         "dasar_hukum": "Pasal 79 Ayat (1) Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan.\n\nPasal 81 Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan penyerahan arsip statis.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Dalam proses melaksanakan penyerahan arsip statis.",
+           "keterangan": "LIHAT LEMBAR KRITERIA"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah melaksanakan penyerahan arsip statis dengan memenuhi kriteria 4.5, 4.6, 4.7, 4.8",
+           "keterangan": "LIHAT LEMBAR KRITERIA"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah melaksanakan penyerahan arsip statis sebanyak 1 kali dengan memenuhi seluruh prosedur dalam kurun waktu 5 (lima) tahun terakhir.",
+           "keterangan": "LIHAT LEMBAR KRITERIA"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah melaksanakan penyerahan arsip statis sebanyak 2 kali dengan memenuhi seluruh prosedur dalam kurun waktu 5 (lima) tahun terakhir.",
+           "keterangan": "LIHAT LEMBAR KRITERIA"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "2",
+   "nama": "ASPEK SUMBER DAYA KEARSIPAN",
+   "bobot": 0.4,
+   "sub": [
+    {
+     "kode": "2.1",
+     "nama": "SUB-ASPEK SUMBER DAYA MANUSIA KEARSIPAN",
+     "bobot": 0.5,
+     "bobot_elektronik": 0.5,
+     "bagian": [
+      {
+       "kode": "",
+       "nama": "",
+       "media": "umum",
+       "pernyataan": [
+        {
+         "kode": "2.1.1",
+         "no": 1,
+         "teks": "Ketersediaan arsiparis tersertifikasi pada unit kearsipan.",
+         "definisi": "Bukti dukung berupa:\nDaftar arsiparis yang tersedia di unit pengolah dengan informasi yang meliputi:\na) nama;\nb) jabatan;\nc) pangkat/golongan;\nd) TMT jabatan terakhir; dan\ne) nomor sertifikat hasil sertifikasi (dilampirkan dokumennya)\n\nLevel 3, bukti dukung dapat berupa surat perintah mengikuti sertifikasi atau Surat pemanggilan mengikuti sertifikasi (sebagai dasar penyusunan surat perintah/tugas untuk mengikuti sertifikasi).\n\nKeterangan terkait sertifikasi adalah sebagai berikut:\n1. Sertifikasi dapat berupa sertifikasi teknis atau sertifikasi dalam jabatan.\n2. Sertifikasi teknis tertentu dapat diikuti oleh arsiparis PNS dan P3K.\n3. Sertifikasi dalam kenaikan jabatan (pertama ke muda, muda ke madya) dapat diperhitungkan bagi arsiparis PNS, apabila belum mengikuti sertifikasi teknis.\n\nApabila arsiparis PNS dan P3K telah diusulkan mengikuti sertifikasi sebanyak 2 tahun berturut-turut, tetapi belum dipanggil ANRI, maka dapat dinilai di Level 4, namun tetap diberikan rekomendasi untuk mengikuti sertifikasi.",
+         "dasar_hukum": "1. Peraturan Kepala ANRI Nomor 6 Tahun 2016 tentang Pedoman Sertifikasi Jabatan Fungsional Arsiparis.\n2. Peraturan Kepala ANRI Nomor 11 Tahun 2009 tentang Pedoman Umum Akreditasi dan Sertifikasi Kearsipan.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum memiliki arsiparis.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Unit kearsipan mengusulkan pengadaan arsiparis.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Tersedia arsiparis pada unit kearsipan yang belum tersertifikasi.",
+           "keterangan": "JIKA MEMILIH PERNYATAAN INI, MAKA WAJIB MENGISI PERNYATAAN PADA NOMOR 4 (2.1. SUB-ASPEK SUMBER DAYA MANUSIA KEARSIPAN)"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Tersedia arsiparis pada unit kearsipan yang dalam proses sertifikasi.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Tersedia arsiparis pada unit kearsipan yang telah tersertifikasi.",
+           "keterangan": ""
+          }
+         ]
+        },
+        {
+         "kode": "2.1.2",
+         "no": 2,
+         "teks": "Jumlah arsiparis pada unit kearsipan yang telah tersertifikasi.",
+         "definisi": "Bukti dukung dapat berupa:\n1. Daftar arsiparis sama seperti yang digunakan di nomor sebelumnya (1.3. Sub-Aspek Sumber Daya Manusia Kearsiapan, Nomor 1).\n2. Pengusulan: dokumen pengusulan sertifikasi dari unit dengan fungsi kepegawaian (disampaikan apabila baru mencapai proses usulan).\n3. Proses sertifikasi: dokumen surat perintah/tugas/dokumen sejenis yang menunjukkan keikutsertaan dalam sertifikasi kearsipan.\n4. Mengikuti dan lulus: dokumen sertifikat hasil sertifikasi arsiparis.\n\nKeterangan terkait sertifikasi adalah sebagai berikut:\n1. Sertifikasi dapat berupa sertifikasi teknis atau sertifikasi dalam jabatan.\n2. Sertifikasi teknis tertentu dapat diikuti oleh arsiparis PNS dan P3K.\n3. Sertifikasi dalam jabatan dapat diperhitungkan bagi arsiparis PNS, apabila belum mengikuti sertifikasi teknis.\n4. Apabila arsiparis PNS baru menduduki jabatan kurang dari 1 tahun dan pangkat kurang dari 2 tahun sehingga belum berkesempatan mengikuti sertifikasi, maka tidak menjadi populasi.\n\nCATATAN:\nBagi arsiparis yang telah mengikuti sertifikasi dan masa berlakunya sudah melampaui masa sertifikasi, dianggap telah mengikuti.",
+         "dasar_hukum": "1. Peraturan Kepala ANRI Nomor 6 Tahun 2016 tentang Pedoman Sertifikasi Jabatan Fungsional Arsiparis.\n2. Peraturan Kepala ANRI Nomor 11 Tahun 2009 tentang Pedoman Umum Akreditasi dan Sertifikasi Kearsipan.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum terdapat arsiparis yang telah tersertifikasi.",
+           "keterangan": "APABILA PADA NOMOR 1 (2.1.SUB-ASPEK SUMBER DAYA MANUSIA KEARSIPAN) DIPILIH JAWABAN A/B/C MAKA NOMOR INI WAJIB DIPILIH JAWABAN A\n\nAPABILA PADA NOMOR 1 (2.1.SUB-ASPEK SUMBER DAYA MANUSIA KEARSIPAN) DIPILIH JAWABAN D/E MAKA NOMOR INI WAJIB DIPILIH JAWABAN B/C/D/E"
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Mengusulkan sertifikasi arsiparis pada unit kearsipan kepada ANRI.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Arsiparis pada unit kearsipan dalam proses sertifikasi arsiparis.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Sebagian arsiparis pada unit kearsipan telah mengikuti dan lulus sertifikasi arsiparis.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Seluruh arsiparis pada unit kearsipan telah mengikuti dan lulus sertifikasi arsiparis.",
+           "keterangan": ""
+          }
+         ]
+        },
+        {
+         "kode": "2.1.3",
+         "no": 3,
+         "teks": "Pengembangan kompetensi arsiparis pada unit kearsipan.",
+         "definisi": "Bukti dukung dapat berupa:\n1. Daftar arsiparis yang tersedia di unit kearsipan.\n2. Pengusulan: dokumen pengusulan sosialisasi/bimtek/pendidikan dan pelatihan (diklat) teknis kearsipan dari unit dengan fungsi kepegawaian.\n3. Mengikuti sosialisasi/bimtek: sertifikat sosialisasi/bimtek kearsipan.\n4. Mengikuti diklat teknis: Surat Tanda Tamat Pendidikan dan Pelatihan (STTPL) Diklat\n\nPendidikan dan pelatihan yang diselenggarakan oleh penyelenggara selain ANRI, wajib telah terakreditasi oleh ANRI.",
+         "dasar_hukum": "Pasal 49 ayat (1) Undang-Undang Nomor 20 Tahun 2023:\n(1) Setiap Pegawai ASN wajib melakukan pengembangan kompetensi melalui pembelajaran secara terus menerus agar tetap relevan dengan tuntutan organisasi.\n(2) Pembelajaran sebagaimana dimaksud pada ayat (1) dilaksanakan melalui sistem pembelajaran terintegrasi.\n(3) Sistem pembelajaran terintegrasi sebagaimana dimaksud pada ayat (2) merupakan pendekatan yang secara komprehensif menempatkan proses pembelajaran Pegawai ASN:\na. terintegrasi dengan pekerjaan;\nb. sebagai bagian penting dan saling terkait dengan komponen Manajemen ASN; dan\nc. terhubung dengan Pegawai ASN lain lintas Instansi Pemerintah maupun dengan pihak terkait.(4) Ketentuan lebih lanjut mengenai pengembangan kompetensi diatur dalam Peraturan Pemerintah.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Arsiparis belum mengikuti pengembangan kompetensi.",
+           "keterangan": "APABILA PADA NOMOR 1 (2.1.SUB-ASPEK SUMBER DAYA MANUSIA KEARSIPAN) DIPILIH JAWABAN A DAN B MAKA NOMOR INI WAJIB DIPILIH JAWABAN A"
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Arsiparis telah diusulkan untuk mengikuti pengembangan kompetensi.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Arsiparis telah mengikuti sosialisasi dan bimtek kearsipan.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Sebagian arsiparis pada unit kearsipan telah mengikuti dan lulus pendidikan dan pelatihan teknis kearsipan.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Seluruh arsiparis pada unit kearsipan telah mengikuti dan lulus pendidikan dan pelatihan teknis kearsipan.",
+           "keterangan": ""
+          }
+         ]
+        },
+        {
+         "kode": "2.1.4",
+         "no": 4,
+         "teks": "Kompetensi teknis pengelola arsip pada unit kearsipan.",
+         "definisi": "Bukti dukung dapat berupa:\n1. Daftar pengelola arsip yang tersedia di unit kearsipan.\n2. Pengusulan: dokumen pengusulan pendidikan dan pelatihan (diklat) teknis kearsipan dari unit dengan fungsi kepegawaian.\n3. Pemanggilan/kepastian: dokumen surat dinas yang menunjukkan pemanggilan peserta/pemberian jadwal/aturan diklat teknis kearsipan.\n4. Proses diklat teknis: dokumen surat perintah/tugas/dokumen sejenis yang menunjukkan keikutsertaan dalam diklat teknis kearsipan.\n5. Mengikuti dan lulus: surat tanda tamat diklat teknis kearsipan.\n\nPendidikan dan pelatihan yang diselenggarakan oleh penyelenggara selain ANRI, wajib telah terakreditasi oleh ANRI.",
+         "dasar_hukum": "Pasal 21 ayat (3) Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan \"Pendidikan dan pelatihan teknis kearsipan pengelola arsip diikuti oleh pegawai negeri atau pegawai lainnya yang akan atau telah menduduki jabatan yang fungsi, tugas, dan tanggung jawabnya melaksanakan kegiatan kearsipan\".",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Pengelola arsip belum memenuhi kompetensi.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Pengelola arsip telah diusulkan untuk mengikuti pendidikan dan pelatihan teknis kearsipan ke unit terkait.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Pengelola arsip telah mendapatkan kepastian untuk mengikuti pendidikan dan pelatihan teknis kearsipan.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Pengelola arsip sedang mengikuti pendidikan dan pelatihan teknis kearsipan.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Pengelola arsip telah mengikuti dan lulus pendidikan dan pelatihan teknis kearsipan.",
+           "keterangan": ""
+          }
+         ],
+         "berlaku_bila": {
+          "kode": "2.1.1",
+          "opsi": "c"
+         },
+         "catatan_penilaian": "Dinilai hanya bila butir 2.1.1 dijawab \"c\" (tersedia arsiparis yang belum tersertifikasi)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kode": "2.2",
+     "nama": "SUB-ASPEK SARANA DAN PRASARANA KEARSIPAN",
+     "bobot": 0.5,
+     "bobot_elektronik": 0.5,
+     "bagian": [
+      {
+       "kode": "",
+       "nama": "",
+       "media": "umum",
+       "pernyataan": [
+        {
+         "kode": "2.2.1",
+         "no": 1,
+         "teks": "Ketersediaan ruangan penyimpanan arsip Inaktif sesuai dengan kriteria.",
+         "definisi": "Pintu darurat dapat berupa pintu berbahan besi/selain besi atau jendela yang memungkinkan untuk evakuasi arsip bila terjadi bencana.",
+         "dasar_hukum": "Keputusan Kepala Arsip Nasional Republik Indonesia Nomor 3 Tahun 2000 Tentang Standar Minimal Gedung dan Ruang Penyimpanan Arsip Inaktif.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Ruangan penyimpanan arsip inaktif belum sesuai kriteria.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Ruangan penyimpanan arsip inaktif memenuhi 1 kriteria.",
+           "keterangan": "LIHAT LEMBAR KRITERIA"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Ruangan penyimpanan arsip inaktif memenuhi 2 kriteria.",
+           "keterangan": "LIHAT LEMBAR KRITERIA"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Ruangan penyimpanan arsip inaktif memenuhi 3 s.d. 4 kriteria.",
+           "keterangan": "LIHAT LEMBAR KRITERIA"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Ruangan penyimpanan arsip inaktif memenuhi seluruh kriteria.",
+           "keterangan": "LIHAT LEMBAR KRITERIA"
+          }
+         ]
+        },
+        {
+         "kode": "2.2.2",
+         "no": 2,
+         "teks": "Ketersediaan peralatan penyimpanan arsip inaktif sesuai dengan kriteria dan berfungsi dengan baik.",
+         "definisi": "Cukup jelas",
+         "dasar_hukum": "Keputusan Kepala Arsip Nasional Republik Indonesia Nomor 3 Tahun 2000 Tentang Standar Minimal Gedung dan Ruang Penyimpanan Arsip Inaktif.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Peralatan penyimpanan arsip inaktif belum sesuai kriteria.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Peralatan penyimpanan arsip inaktif memenuhi 1 s.d. 3 kriteria.",
+           "keterangan": "LIHAT LEMBAR KRITERIA"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Peralatan penyimpanan arsip inaktif memenuhi 4 s.d. 6 kriteria.",
+           "keterangan": "LIHAT LEMBAR KRITERIA"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Peralatan penyimpanan arsip inaktif memenuhi 7 s.d. 9 kriteria.",
+           "keterangan": "LIHAT LEMBAR KRITERIA"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Peralatan penyimpanan arsip inaktif memenuhi seluruh kriteria.",
+           "keterangan": "LIHAT LEMBAR KRITERIA"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

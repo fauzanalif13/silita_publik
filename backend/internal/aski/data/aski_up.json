@@ -1,0 +1,1407 @@
+{
+ "unit": "up",
+ "nama": "Unit Pengolah",
+ "judul": "Formulir Audit Sistem Kearsipan Internal Pemerintah Daerah pada Unit Pengolah",
+ "tahun": 2025,
+ "aspek": [
+  {
+   "kode": "1",
+   "nama": "ASPEK PENGELOLAAN ARSIP DINAMIS",
+   "bobot": 0.7,
+   "sub": [
+    {
+     "kode": "1.1",
+     "nama": "SUB-ASPEK PENCIPTAAN",
+     "bobot": 0.2,
+     "bobot_elektronik": 0.28,
+     "bagian": [
+      {
+       "kode": "A",
+       "nama": "BAGIAN ELEKTRONIK",
+       "media": "elektronik",
+       "pernyataan": [
+        {
+         "kode": "1.1.A.1",
+         "no": 1,
+         "teks": "Unit pengolah membuat naskah dinas sesuai dengan tata naskah dinas yang berlaku.",
+         "definisi": "INFORMASI:\n1. Akun kepala perangkat daerah (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat hanya sampai Akun Kepala Perangkat Daerah);\n2. Akun kepala bidang (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat sampai dengan Akun Bidang); dan\n\n10 sampel naskah dinas yang minimal terdiri dari 3 jenis naskah dinas.\n\nBukti dukung yang disampaikan berupa tangkapan layar tampilan pada menu \"Tandatangan Naskah\" dan unduhan sampel naskah dinas dari akun Kepala Unit Pengolah.\n\nJika menggunakan aplikasi SRIKANDI:\n1. Sampel naskah dinas diambil pada saat kegiatan self assesment/verifikasi lapangan.\n2. Sampel naskah dinas berupa 10 naskah yang ditampilkan melalui menu \"Daftar Naskah Keluar\" dengan filter TERKIRIM pada kolom STATUS KIRIM. (Naskah Dinas Khas hanya berupa lampiran di SRIKANDI dan untuk produk final hukum harus di lihat dari JDIH)\n3. Sampel naskah dinas sebanyak 10 naskah dinas dengan ketentuan:\na) Apabila unit pengolah menghasilkan naskah dinas khas (naskah dinas yang secara spesifik dihasilkan sesuai dengan fungsi unit pengolah), maka jumlah sampel sebanyak 9 naskah dinas ditambah 1 naskah dinas khas di menu \"Daftar Naskah Keluar\".\nb) Apabila unit pengolah tidak menghasilkan naskah dinas khas (naskah dinas yang secara spesifik dihasilkan sesuai dengan fungsi unit pengolah), maka jumlah sampel sebanyak 10 naskah dinas di menu \"Daftar Naskah Keluar\".\n\nContoh naskah dinas khas:\n- Unit dengan fungsi Pelatihan dan Pendidikan = STTPL\n- Unit dengan fungsi Hukum = Produk Hukum\n- Unit dengan fungsi Kerjasama = MoU\n(disesuaikan dengan fungsi dari unit pengolah yang menjadi objek pengawasan).\n\n4. Kesesuaian naskah dinas yang diperiksa meliputi:\na) Penomoran naskah dinas (pemberian nomor dan pencantuman kode klasifikasi). (Untuk di SRIKANDI penomoran naskah dinas tersentral di UK)\nb) Struktur naskah dinas (kepala, batang tubuh/isi, dan kaki naskah).\nc) Format naskah dinas (jenis huruf, ukuran huruf, nomor halaman, tembusan, lampiran, dan penggunaan logo/lambang negara).\n\nApabila salah satu kesesuaian tidak terpenuhi, maka diputuskan tidak sesuai dengan Tata Naskah Dinas yang berlaku.\n\n*) Pengambilan 10 sampel naskah dinas pada aplikasi sejenis SRIKANDI dapat menyesuaikan dengan menu yang memiliki proses bisnis serupa.\n\nCatatan Aplikasi sejenis ketentuan:\n1. Legalitas melalui kebijakan yang ditetapkan oleh pimpinan\n2. Koordinasi dengan kominfo terkait data aplikasi sejenis SRIKANDI (menunggu koordinasi)\n\nProses Bisnis Kearsipan:\n1. Penciptaan;\n2. Penggunaan; dan\n3. Pemeliharaan (pemberkasan).\n\nUntuk melihat pemberkasan: menggunakan fitur naskah masuk dan naskah keluar pada akun pencatat surat utama, kemudian pada kolom pencarian, cari berdasarkan tahun dan status berkas.Bukti dukung yang disampaikan berupa tangkapan layar tampilan pada menu \"Tandatangan Naskah\" dan unduhan sampel naskah dinas dari akun Pimpinan Unit Pengolah.",
+         "dasar_hukum": "Tata Naskah Dinas yang berlaku di masing-masing Pemerintah Daerah.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Seluruh sampel naskah dinas belum sesuai dengan tata naskah dinas yang berlaku.",
+           "keterangan": "LIHAT KESESUAIAN DI DEFINISI OPERASIONAL NOMOR 4"
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Sebanyak 1 s.d. 3 sampel naskah dinas sesuai dengan tata naskah dinas yang berlaku.",
+           "keterangan": "LIHAT KESESUAIAN DI DEFINISI OPERASIONAL NOMOR 4"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Sebanyak 4 s.d. 6 sampel naskah dinas sesuai dengan tata naskah dinas yang berlaku.",
+           "keterangan": "LIHAT KESESUAIAN DI DEFINISI OPERASIONAL NOMOR 4"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Sebanyak 7 s.d. 9 sampel naskah dinas sesuai dengan tata naskah dinas yang berlaku.",
+           "keterangan": "LIHAT KESESUAIAN DI DEFINISI OPERASIONAL NOMOR 4"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Seluruh sampel naskah dinas sesuai dengan tata naskah dinas yang berlaku.",
+           "keterangan": "LIHAT KESESUAIAN DI DEFINISI OPERASIONAL NOMOR 4"
+          }
+         ]
+        },
+        {
+         "kode": "1.1.A.2",
+         "no": 2,
+         "teks": "Pimpinan unit pengolah menandatangani naskah dinas yang dibuat oleh unit pengolah menggunakan Tanda Tangan Elektronik (TTE) terverifikasi.",
+         "definisi": "INFORMASI:\n1. Akun kepala perangkat daerah (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat hanya sampai Akun Kepala Perangkat Daerah);\n2. Akun kepala bidang (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat sampai dengan Akun Bidang); dan\n\n10 sampel naskah dinas yang minimal terdiri dari 3 jenis naskah dinas.\n\nBukti dukung berupa:\n1. Sampel naskah dinas yang digunakan pada nomor sebelumnya (1.1. Sub-Aspek Penciptaan, A. Bagian Elektronik, Nomor 1).\n2. Tangkapan layar verifikasi TTE pada aplikasi Panter atau verifikasi PDF Kementerian Komdigi.\n\nKetentuan terkait TTE:\n1. TTE dapat divisualisasikan dalam berbagai macam bentuk seperti spesimen/QR Code, sesuai dengan kebijakan dari masing-masing instansi.\n2. Penandatanganan menggunakan TTE dapat dilakukan melalui aplikasi SRIKANDI/aplikasi sejenis SRIKANDI/aplikasi penandatanganan elektronik lainnya.\n3. TTE dianggap sah apabila sertifikat digital dapat diverifikasi dengan aplikasi desktop Panter/BeSign (milik BSrE) atau verifikasi pdf pada situs Komdigi.",
+         "dasar_hukum": "Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Seluruh sampel naskah dinas belum ditandatangani menggunakan TTE terverifikasi.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Sebanyak 1 s.d. 3 sampel naskah dinas telah ditandatangani menggunakan TTE terverifikasi.",
+           "keterangan": "LIHAT KETENTUAN TERKAIT TTE"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Sebanyak 4 s.d. 6 sampel naskah dinas telah ditandatangani menggunakan TTE terverifikasi.",
+           "keterangan": "LIHAT KETENTUAN TERKAIT TTE"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Sebanyak 7 s.d. 9 sampel naskah dinas telah ditandatangani menggunakan TTE terverifikasi.",
+           "keterangan": "LIHAT KETENTUAN TERKAIT TTE"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Seluruh sampel naskah dinas telah ditandatangani menggunakan TTE terverifikasi.",
+           "keterangan": "LIHAT KETENTUAN TERKAIT TTE"
+          }
+         ]
+        },
+        {
+         "kode": "1.1.A.3",
+         "no": 3,
+         "teks": "Jumlah naskah dinas yang telah ditandatangani dan dikirim oleh pimpinan unit pengolah melalui aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+         "definisi": "INFORMASI:\n1. Akun kepala perangkat daerah (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat hanya sampai Akun Kepala Perangkat Daerah);\n2. Akun kepala bidang (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat sampai dengan Akun Bidang).\n\nBukti dukung yang disampaikan berupa tangkapan layar tampilan pada menu \"Tandatangan Naskah\" dan dashboard bagian \"Tandatangan Naskah\" dari akun Pimpinan Unit Pengolah.\n\nJumlah naskah dinas ENTRI pada menu TANDATANGAN NASKAH masih meliputi status DITOLAK, DIPERBAIKI, dan BELUM DITANDATANGANI. Sedangkan jumlah naskah dinas BELUM DIKIRIM pada bagian dashboard TANDATANGAN NASKAH, meliputi status penandatanganan SETUJU.\n\n*) Aplikasi sejenis SRIKANDI dapat menyesuaikan dengan menu yang memiliki proses bisnis serupa.",
+         "dasar_hukum": "-",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum terdapat naskah dinas yang ditandatangani dan dikirim melalui aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Terdapat lebih dari 0% s.d. 50% naskah dinas yang ditandatangani dan dikirim melalui aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Terdapat lebih dari 50% s.d. 70% naskah dinas yang ditandatangani dan dikirim melalui aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Terdapat lebih dari 70% s.d. 90% naskah dinas yang ditandatangani dan dikirim melalui aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Terdapat lebih dari 90% s.d. 100% naskah dinas yang ditandatangani dan dikirim melalui aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          }
+         ]
+        },
+        {
+         "kode": "1.1.A.4",
+         "no": 4,
+         "teks": "Jumlah naskah dinas yang telah ditindaklanjuti oleh pimpinan unit pengolah melalui aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+         "definisi": "INFORMASI:\n1. Akun kepala perangkat daerah (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat hanya sampai Akun Kepala Perangkat Daerah);\n2. Akun kepala bidang (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat sampai dengan Akun Bidang).\n\nBukti dukung yang disampaikan berupa tangkapan layar tampilan pada menu \"Daftar Naskah Masuk\" dan dashboard bagian \"Naskah Masuk\" dari akun Kepala Unit Pengolah.\n\nTindaklajut pada aplikasi SRIKANDI meliputi membalas, memberikan disposisi, koordinasi, arahan, dan menyelesaikan melalui tombol TINDAK LANJUT. (Untuk data dukung TINDAK LANJUT perlu dibuatkan keterangan telah ditindaklanjuti sebagai data dukung)\n\n*) Aplikasi sejenis SRIKANDI dapat menyesuaikan dengan menu yang memiliki proses bisnis serupa.",
+         "dasar_hukum": "-",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum terdapat naskah dinas yang ditindaklanjuti melalui aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Terdapat lebih dari 0% s.d. 50% naskah dinas yang ditindaklanjuti melalui aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Terdapat lebih dari 50% s.d. 70% naskah dinas yang ditindaklanjuti melalui aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Terdapat lebih dari 70% s.d. 90% naskah dinas yang ditindaklanjuti melalui aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Terdapat lebih dari 90% s.d. 100% naskah dinas yang ditindaklanjuti melalui aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kode": "B",
+       "nama": "BAGIAN KONVENSIONAL",
+       "media": "konvensional",
+       "pernyataan": [
+        {
+         "kode": "1.1.B.1",
+         "no": 1,
+         "teks": "Pembuatan naskah dinas sesuai dengan Tata Naskah Dinas yang berlaku.",
+         "definisi": "Apabila unit pengolah menghasilkan naskah dinas khas (naskah dinas yang secara spesifik dihasilkan sesuai dengan fungsi unit pengolah), maka sampel berupa naskah dinas konvensional sebanyak 10 naskah dengan ketentuan:\n1. surat perintah/naskah dinas dengan fungsi sejenis (minimal 3 naskah).\n2. surat dinas/naskah dinas dengan fungsi sejenis (minimal 3 naskah).\n3. nota dinas/naskah dinas dengan fungsi sejenis (minimal 3 naskah).\n4. naskah dinas khas (1 naskah).\n\nApabila unit pengolah tidak menghasilkan naskah dinas khas (naskah dinas yang secara spesifik dihasilkan sesuai dengan fungsi unit pengolah), maka sampel berupa naskah dinas konvensional sebanyak 10 naskah dengan minimal 3 jenis naskah dinas yaitu:\n1. surat perintah/naskah dinas dengan fungsi sejenis.\n2. surat dinas/naskah dinas dengan fungsi sejenis.\n3. nota dinas/naskah dinas dengan fungsi sejenis.\n\nKesesuaian naskah dinas yang diperiksa meliputi:\na) Penomoran naskah dinas (pemberian nomor dan pencantuman kode klasifikasi).\nb) Penggunaan kertas (ukuran dan berat kertas).\nc) Struktur naskah dinas (kepala, batang tubuh/isi, dan kaki naskah).\nd) Format naskah dinas (jenis huruf, ukuran huruf, kata penyambung perpindahan halaman, batas tepi, nomor halaman, tembusan, lampiran, dan penggunaan logo/lambang negara).\ne) Paraf\nf) Penggunaan cap dinas (bentuk dan warna).\ng) Penandatanganan (kewenangan dan pelimpahan wewenang).\n\nApabila salah satu kesesuaian tidak terpenuhi, maka diputuskan tidak sesuai dengan Tata Naskah Dinas yang berlaku.",
+         "dasar_hukum": "Tata Naskah Dinas yang berlaku di masing-masing instansi.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Seluruh sampel naskah dinas belum sesuai dengan tata naskah dinas yang berlaku.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Sebanyak 1 s.d. 3 sampel naskah dinas sesuai dengan tata naskah dinas yang berlaku.",
+           "keterangan": "LIHAT KESESUAIAN DI DEFINISI OPERASIONAL"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Sebanyak 4 s.d. 6 sampel naskah dinas sesuai dengan tata naskah dinas yang berlaku.",
+           "keterangan": "LIHAT KESESUAIAN DI DEFINISI OPERASIONAL"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Sebanyak 7 s.d. 9 sampel naskah dinas sesuai dengan tata naskah dinas yang berlaku.",
+           "keterangan": "LIHAT KESESUAIAN DI DEFINISI OPERASIONAL"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Seluruh sampel naskah dinas sesuai dengan tata naskah dinas yang berlaku.",
+           "keterangan": "LIHAT KESESUAIAN DI DEFINISI OPERASIONAL"
+          }
+         ]
+        },
+        {
+         "kode": "1.1.B.2",
+         "no": 2,
+         "teks": "Unit pengolah mengendalikan naskah dinas masuk konvensional.",
+         "definisi": "Bukti dukung berupa dokumentasi yang menunjukkan penerimaan naskah dinas masuk oleh unit pengolah.",
+         "dasar_hukum": "Peraturan Arsip Nasional Republik Indonesia Nomor 5 Tahun 2021 tentang Pedoman Umum Tata Naskah Dinas.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan pengendalian naskah dinas masuk konvensional.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah melaksanakan 1 kegiatan pengendalian naskah dinas masuk konvensional.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah melaksanakan 2 kegiatan pengendalian naskah dinas masuk konvensional.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah melaksanakan 3 kegiatan pengendalian naskah dinas masuk konvensional.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah melaksanakan seluruh kegiatan pengendalian naskah dinas masuk konvensional.",
+           "keterangan": "LIHAT KRITERIA"
+          }
+         ]
+        },
+        {
+         "kode": "1.1.B.3",
+         "no": 3,
+         "teks": "Unit pengolah mengendalikan naskah dinas keluar konvensional.",
+         "definisi": "Bukti dukung berupa sarana pencatatan yang memuat naskah dinas yang diterima.",
+         "dasar_hukum": "Peraturan Arsip Nasional Republik Indonesia Nomor 5 Tahun 2021 tentang Pedoman Umum Tata Naskah Dinas.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan pengendalian naskah dinas keluar konvensional.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah melaksanakan 1 kegiatan pengendalian naskah dinas keluar konvensional.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah melaksanakan 2 kegiatan pengendalian naskah dinas keluar konvensional.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah melaksanakan 3 kegiatan pengendalian naskah dinas keluar konvensional.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah melaksanakan seluruh kegiatan pengendalian naskah dinas keluar konvensional.",
+           "keterangan": "LIHAT KRITERIA"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kode": "1.2",
+     "nama": "SUB-ASPEK PENGGUNAAN ARSIP",
+     "bobot": 0.2,
+     "bobot_elektronik": 0.28,
+     "bagian": [
+      {
+       "kode": "A",
+       "nama": "BAGIAN ELEKTRONIK",
+       "media": "elektronik",
+       "pernyataan": [
+        {
+         "kode": "1.2.A.1",
+         "no": 1,
+         "teks": "Unit pengolah melayankan arsip aktif pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI berdasarkan Sistem Klasifikasi Keamanan dan Akses Arsip Dinamis (SKKAAD)",
+         "definisi": "Bukti dukung yang disampaikan berupa:\n1. \"Daftar Arsip Aktif\" hasil pemberkasan dari naskah dinas pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI (dapat dilihat dari akun Tata Usaha/Sekretaris/Pengelola Central File Unit Pengolah).\n2. Sarana pencatatan layanan arsip dapat berupa formulir daring (contoh: Google Form, Zoho Form, dsb.) maupun buku pencatatan secara manual.\n\nDaftar naskah masuk dan/atau daftar naskah keluar tidak termasuk ke dalam \"Daftar Arsip Aktif\".\n\nApabila tidak terdapat kolom Klasifikasi Keamanan, untuk melihat layanan arsip berdasarkan SKKAAD dapat dilakukan pengambilan sampel layanan arsip dan membandingkan secara manual dengan kebijakan SKKAAD yang berlaku.\n\nPelayanan dilihat pada saat masa audit (contoh: tahun pengawasan 2025, maka masa audit 2024).\n\nContoh bentuk pelayanan arsip aktif pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI:\n1. Meminta salinan arsip aktif dalam bentuk dokumen digital (soft file).\n2. Mengakses informasi berkas tertentu.",
+         "dasar_hukum": "",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum terdapat daftar arsip aktif untuk kegiatan layanan arsip aktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Terdapat daftar arsip aktif untuk kegiatan layanan arsip aktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Terdapat daftar arsip aktif untuk kegiatan layanan arsip aktif berdasarkan SKKAAD.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Terdapat daftar arsip aktif untuk kegiatan layanan arsip aktif berdasarkan SKKAAD dan sarana pencatatan layanan arsip.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Terdapat daftar arsip aktif untuk kegiatan layanan arsip aktif berdasarkan SKKAAD dan melaksanakan layanan yang dicatat pada sarana pencatatan layanan arsip yang tersedia.",
+           "keterangan": ""
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kode": "B",
+       "nama": "BAGIAN KONVENSIONAL",
+       "media": "konvensional",
+       "pernyataan": [
+        {
+         "kode": "1.2.B.1",
+         "no": 1,
+         "teks": "Unit pengolah melayankan arsip aktif konvensional berdasarkan Sistem Klasifikasi Keamanan dan Akses Arsip Dinamis (SKKAAD).",
+         "definisi": "Bukti dukung yang disampaikan berupa:\n1. \"Daftar Arsip Aktif\" hasil pemberkasan dari naskah dinas konvensional yang dihasilkan.\n2. Sarana pencatatan layanan arsip dapat berupa formulir daring (contoh: Google Form, Zoho Form, dsb.), buku pencatatan secara manual, maupun out indicator.\n\nDaftar naskah masuk dan/atau daftar naskah keluar tidak termasuk ke dalam \"Daftar Arsip Aktif\".\n\nApabila tidak terdapat kolom Klasifikasi Keamanan, untuk melihat layanan arsip berdasarkan SKKAAD dapat dilakukan pengambilan sampel layanan arsip dan membandingkan secara manual dengan kebijakan SKKAAD yang berlaku.\n\nPelayanan dilihat pada saat masa audit. (Contoh: Pengawasan internal dilaksanakan tahun 2025, maka masa audit/arsip yang dijadikan bukti dukung adalah arsip yang dilayankan pada kurun waktu tahun 2024).\n\nContoh bentuk pelayanan arsip aktif konvensional:\n1. Meminjam fisik arsip.\n2. Meminta copy file.\n2. Mengakses informasi pada file tertentu.",
+         "dasar_hukum": "SKKAAD yang berlaku di masing-masing instansi.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum terdapat daftar arsip aktif untuk kegiatan layanan arsip aktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Terdapat daftar arsip aktif untuk kegiatan layanan arsip aktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Terdapat daftar arsip aktif untuk kegiatan layanan arsip aktif berdasarkan SKKAAD.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Terdapat daftar arsip aktif untuk kegiatan layanan arsip aktif berdasarkan SKKAAD dan sarana pencatatan layanan arsip.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Terdapat daftar arsip aktif untuk kegiatan layanan arsip aktif berdasarkan SKKAAD dan melaksanakan layanan yang dicatat pada sarana pencatatan layanan arsip yang tersedia.",
+           "keterangan": ""
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kode": "1.3",
+     "nama": "SUB-ASPEK PEMELIHARAAN",
+     "bobot": 0.35,
+     "bobot_elektronik": 0.44,
+     "bagian": [
+      {
+       "kode": "A",
+       "nama": "BAGIAN ELEKTRONIK",
+       "media": "elektronik",
+       "pernyataan": [
+        {
+         "kode": "1.3.A.1",
+         "no": 1,
+         "teks": "Unit pengolah memberkaskan arsip aktif pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+         "definisi": "INFORMASI:\n1. Akun kepala perangkat daerah (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat hanya sampai Akun Kepala Perangkat Daerah), maka pemberkaasan dapat dilihat pada akun Tata Usaha;\n2. Akun kepala bidang (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat sampai dengan Akun Bidang), maka pemberkaasan dapat dilihat pada akun bidang.\n\nBukti dukung yang disampaikan berupa tangkapan layar tampilan pada menu \"Pemberkasan Arsip Aktif\" dari akun Tata Usaha/Sekretaris/Pengelola Central File Unit Pengolah.\n\nJika menggunakan aplikasi SRIKANDI:\n1. Sampel berkas diambil pada saat kegiatan verifikasi lapangan.\n2. Sampel berkas diambil dari seluruh berkas yang tampil pada halaman pertama menu \"Pemberkasan Arsip Aktif\" (standar sampel adalah 5 s.d. 10 berkas).\n3. Pemberkasan dilaksanakan terhadap naskah masuk dan naskah keluar dengan melihat jenis naskah dinas dari item pada isi berkas (statistik naskah masuk dan naskah keluar pada dashboard bagian \"Pemberkasan Naskah\" tidak memperlihatkan kegiatan pemberkasan arsip).\n4. Dalam hal pemberkasan, disposisi termasuk ke dalam tipe naskah masuk.\n5. Kesesuaian pemberkasan dengan klasifikasi arsip dapat dilihat dengan mencocokkan kode klasifikasi yang tercantum pada item isi berkas dengan berkas, serta kebijakan Klasifikasi Arsip yang berlaku (minimal kode klasifikasi yang termuat tidak hanya primer).\n\nCatatan:\nNaskah keluar yang dimaksud disini adalah naskah yang dibuat yang sudah diberkaskan pada Dashoboard bagian \"PEMBERKASAN NASKAH\".\nNaskah masuk yang dimaksud disini adalah naskah yang diterima yang sudah diberkaskan pada Dashboard bagian \"PEMBERKASAN NASKAH\"\n\n*) Aplikasi sejenis SRIKANDI dapat menyesuaikan dengan menu yang memiliki proses bisnis serupa.",
+         "dasar_hukum": "1. Peraturan ANRI Nomor 9 Tahun 2018 tentang Pedoman Pemeliharaan Arsip Dinamis.\n2. Kebijakan klasifikasi arsip yang berlaku di masing-masing instansi.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan pemberkasan arsip aktif pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah membuat folder pemberkasan pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI, tetapi belum terdapat arsip aktif yang diberkaskan.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah melaksanakan pemberkasan pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI terhadap naskah masuk atau naskah keluar.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah melaksanakan pemberkasan pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI terhadap terhadap naskah masuk dan naskah keluar.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah melaksanakan pemberkasan pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI terhadap terhadap naskah masuk dan naskah keluar sesuai dengan klasifikasi arsip.",
+           "keterangan": ""
+          }
+         ]
+        },
+        {
+         "kode": "1.3.A.2",
+         "no": 2,
+         "teks": "Rata-rata persentase pemberkasan arsip aktif yang dilaksanakan oleh unit pengolah pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+         "definisi": "INFORMASI:\n1. Akun kepala perangkat daerah (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat hanya sampai Akun Kepala Perangkat Daerah);\n2. Akun kepala bidang (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat sampai dengan Akun Bidang).\n\nJika nomor sebelumnya (1.3. Sub-Aspek Pemeliharaan, A. Bagian Elektronik, Nomor 1) tidak dinilai pada jawaban e, maka pernyataan ini dinilai pada jawaban a.\n\nBukti dukung yang disampaikan berupa tangkapan layar tampilan pada dashboard bagian \"Pemberkasan Naskah\" dari akun Tata Usaha/Sekretaris/Pengelola Central File Unit Pengolah.\n\nCatatan:\nNaskah keluar yang dimaksud disini adalah naskah yang dibuat yang sudah diberkaskan pada Dashboard bagian \"PEMBERKASAN NASKAH\"\nNaskah masuk yang dimaksud disini adalah naskah yang diterima yang sudah diberkaskan pada Dashboard bagian \"PEMBERKASAN NASKAH\"\n\n*) Aplikasi sejenis SRIKANDI dapat menyesuaikan dengan menu yang memiliki proses bisnis serupa.",
+         "dasar_hukum": "-",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan pemberkasan arsip aktif pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Rata-rata persentase pemberkasan arsip aktif pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI mencapai lebih dari 0% s.d. 50%.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Rata-rata persentase pemberkasan arsip aktif pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI mencapai lebih dari 50% s.d. 70%.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Rata-rata persentase pemberkasan arsip aktif pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI mencapai lebih dari 70% s.d. 90%.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Rata-rata persentase pemberkasan arsip aktif pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI mencapai lebih dari 90% s.d. 100%.",
+           "keterangan": "GUNAKAN KALKULATOR"
+          }
+         ]
+        },
+        {
+         "kode": "1.3.A.3",
+         "no": 3,
+         "teks": "Unit pengolah menyusun dan menyampaikan daftar arsip aktif pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI kepada unit kearsipan.",
+         "definisi": "INFORMASI:\n1. Akun kepala perangkat daerah (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat hanya sampai Akun Kepala Perangkat Daerah);\n2. Akun kepala bidang (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat sampai dengan Akun Bidang).\n\nBukti dukung yang disampaikan berupa:\n1. \"Daftar Arsip Aktif\" hasil pemberkasan dari naskah dinas pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI; dan\n2. Naskah dinas internal tentang penyampaian daftar arsip aktif;\ndari akun Tata Usaha/Sekretaris/Pengelola Central File Unit Pengolah.\n\nFormat pada daftar arsip aktif sekurang-kurangnya meliputi:\n1. Daftar Berkas:\na) unit pengolah\nb) nomor berkas\nc) kode klasifikasi\nd) uraian informasi berkas\ne) kurun waktu\nf) jumlah\ng) keterangan\n2. Daftar Isi Berkas:\na) nomor berkas\nb) nomor item arsip\nc) kode klasifikasi\nd) uraian informasi arsip\ne) tanggal\nf) jumlah\ng) keterangan\n\nApabila pada saat tahun pengawasan (contoh: 2025) format daftar arsip aktif belum sesuai ketentuan, unit kearsipan wajib menyesuaikan sesuai ketentuan pada tahun pengawasan berikutnya (contoh: 2026).\n\nRutinitas dilihat dalam kurun waktu 2 tahun terakhir dari tahun pengawasan (contoh: tahun pengawasan 2025, 2 tahun terakhir adalah 2024 dan 2023).\n\nPenilaian untuk jawaban lebih tinggi dapat dilaksanakan apabila jawaban yang lebih rendah telah terpenuhi. Contoh: Apabila telah menyampaikan daftar arsip aktif, tetapi belum sesuai, maka penilaian berada di jawaban b.",
+         "dasar_hukum": "Pasal 42 Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum menyusun daftar arsip aktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah menyusun daftar arsip, tetapi belum sesuai ketentuan.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah menyusun daftar arsip aktif yang terdiri dari daftar berkas dan daftar isi berkas sesuai ketentuan.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah menyusun daftar arsip aktif yang terdiri dari daftar berkas dan daftar isi berkas sesuai ketentuan, tetapi belum menyampaikan kepada unit kearsipan secara rutin.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah menyusun daftar arsip aktif yang terdiri dari daftar berkas dan daftar isi berkas sesuai ketentuan, serta menyampaikan kepada unit kearsipan secara rutin.",
+           "keterangan": ""
+          }
+         ]
+        },
+        {
+         "kode": "1.3.A.4",
+         "no": 4,
+         "teks": "Berkas yang telah ditutup oleh unit pengolah pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI tidak melewati retensi aktif sesuai Jadwal Retensi Arsip (JRA).",
+         "definisi": "INFORMASI:\n1. Akun kepala perangkat daerah (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat hanya sampai Akun Kepala Perangkat Daerah);\n2. Akun kepala bidang (Apabila konfigurasi SRIKANDI atau Aplikasi Sejenis dibuat sampai dengan Akun Bidang).\n\nBukti dukung yang disampaikan berupa tangkapan layar tampilan pada menu \"Pemberkasan Arsip Aktif\" dari akun Tata Usaha/Sekretaris/Pengelola Central File Unit Pengolah.\n\nJika menggunakan aplikasi SRIKANDI:\n1. Sampel berkas diambil pada saat kegiatan verifikasi lapangan.\n2. Sampel berkas diambil dengan menampilkan 100 berkas pada menu \"Pemberkasan Arsip Aktif\".\n3. Berkas yang telah ditutup ditunjukkan dengan kata-kata \"TUTUP\" pada kolom \"Aksi\".\n4. Masa retensi dapat dilihat dari tahun yang tampil pada kolom \"Akhir Retensi Aktif\".\n\nPanduan perhitungan tahun:\n1. Akhir retensi aktif lebih dari 2 tahun: tahun pengawasan 2025, tahun yang tampil 2022, 2021, 2020, 2019, dst.\n2. Akhir retensi aktif sampai dengan 2 tahun: tahun pengawasan 2025, tahun yang tampil 2023.\n3. Akhir retensi aktif sampai dengan 1 tahun: tahun pengawasan 2025, tahun yang tampil 2024.\n\nContoh, apabila terdapat sampel berkas dengan kondisi:\n1. berkas 1 memiliki akhir retensi aktif tidak melewati tahun pengawasan;\n2. berkas 2 memiliki akhir retensi aktif sampai dengan 2 tahun;\n3. berkas 3 memiliki akhir retensi aktif sampai dengan 1 tahun;\nmaka penilaian dilaksanakan terhadap sampel berkas 2 yang memiliki akhir retensi aktif sampai dengan 2 tahun (akhir retensi aktif dengan tahun tertua).\n\nApabila instansi belum memiliki JRA/baru memiliki sebagian JRA, maka retensi dihitung dengan mengambil sampel berkas dari daftar arsip inaktif lalu menyandingkannya dengan pedoman retensi arsip masing-masing urusan.\n\nCatatan:\nApabila belum terdapat JRA dan belum terdapat PRA maka dalam kurun waktu 5 tahun terakhir tidak terdapat aktivitas apapun maka dianggap sudah habis retensi.\n\n*) Aplikasi sejenis SRIKANDI dapat menyesuaikan dengan menu yang memiliki proses bisnis serupa.",
+         "dasar_hukum": "Kebijakan JRA yang berlaku di masing-masing instansi dan/atau pedoman retensi arsip masing-masing urusan.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum terdapat berkas yang ditutup.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Terdapat berkas yang telah ditutup dengan akhir retensi aktif lebih dari 2 tahun dari tahun pengawasan.",
+           "keterangan": "LIHAT PANDUAN PERHITUNGAN TAHUN"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Terdapat berkas yang telah ditutup dengan akhir retensi aktif sampai dengan 2 tahun dari tahun pengawasan.",
+           "keterangan": "LIHAT PANDUAN PERHITUNGAN TAHUN"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Terdapat berkas yang telah ditutup dengan akhir retensi aktif sampai dengan 1 tahun dari tahun pengawasan.",
+           "keterangan": "LIHAT PANDUAN PERHITUNGAN TAHUN"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Terdapat berkas yang telah ditutup dengan akhir retensi aktif tidak melebihi tahun pengawasan.",
+           "keterangan": "LIHAT PANDUAN PERHITUNGAN TAHUN"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kode": "B",
+       "nama": "BAGIAN KONVENSIONAL",
+       "media": "konvensional",
+       "pernyataan": [
+        {
+         "kode": "1.3.B.1",
+         "no": 1,
+         "teks": "Unit pengolah memberkaskan arsip aktif konvensional.",
+         "definisi": "Bukti dukung yang disampaikan berupa:\n1. Dokumen yang menunjukkan rencana pemberkasan sesuai definisi rencana pemberkasan; atau\n2. Dokumentasi pelaksanaan pemberkasan dengan menunjukkan isi naskah dinas yang diberkaskan.\n3. Daftar arsip aktif hasil pemberkasan.\n\nPemberkasan arsip aktif yang dimaksud pada pernyataan ini dilaksanakan terhadap arsip konvensional.\n\nRencana pemberkasan adalah daftar identifikasi arsip yang akan diberkaskan berdasarkan kegiatan unit pengolah yang tercantum dalam Dokumen Pelaksanaan Anggaran (DPA) yang dimiliki oleh unit pengolah dan menentukan jenis arsip yang akan diberkaskan sesuai dengan transaksi (transaksi dapat berbentuk masalah (rubrik), kegiatan (dosier) atau series (jenis)).\n\nKesesuaian pemberkasan dengan klasifikasi arsip dapat dilihat dengan mencocokkan kode klasifikasi yang tercantum pada item isi berkas dengan berkas, serta kebijakan Klasifikasi Arsip yang berlaku (minimal kode klasifikasi yang termuat tidak hanya primer).",
+         "dasar_hukum": "1. Pasal 42 Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan.\n2. Peraturan ANRI Nomor 9 Tahun 2018 tentang Pedoman Pemeliharaan Arsip Dinamis.\n3. Kebijakan klasifikasi arsip yang berlaku di masing-masing instansi.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan pemberkasan arsip aktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah merencanakan pemberkasan arsip aktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah melaksanakan pemberkasan terhadap arsip yang dibuat atau arsip yang diterima.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah melaksanakan pemberkasan terhadap arsip yang dibuat dan arsip yang diterima.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah melaksanakan pemberkasan terhadap arsip yang dibuat dan arsip yang diterima, sesuai dengan klasifikasi arsip.",
+           "keterangan": ""
+          }
+         ]
+        },
+        {
+         "kode": "1.3.B.2",
+         "no": 2,
+         "teks": "Persentase pemberkasan arsip aktif konvensional oleh unit pengolah.",
+         "definisi": "Jika nomor sebelumnya (1.3. Sub-Aspek Pemeliharaan, B. Bagian Konvensional, Nomor 1) tidak dinilai pada jawaban e, maka pernyataan ini dinilai pada jawaban a.\n\nBukti dukung yang disampaikan berupa \"Daftar Arsip Aktif\" hasil pemberkasan terhadap arsip konvensional.\n\nMelihat fisik arsip yang masih disimpan oleh unit pengolah di dalam filling cabinet/sarana sejenis yang digunakan.",
+         "dasar_hukum": "-",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan pemberkasan arsip aktif konvensional.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Rata-rata pemberkasan arsip aktif konvensional mencapai lebih dari 0% s.d. 50%.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Rata-rata pemberkasan arsip aktif konvensional mencapai lebih dari 50% s.d. 70%.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Rata-rata pemberkasan arsip aktif konvensional mencapai lebih dari 70% s.d. 90%.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Rata-rata pemberkasan arsip aktif mencapai lebih dari 90% s.d. 100%.",
+           "keterangan": ""
+          }
+         ]
+        },
+        {
+         "kode": "1.3.B.3",
+         "no": 3,
+         "teks": "Unit pengolah menyusun dan menyampaikan daftar arsip aktif konvensional kepada unit kearsipan.",
+         "definisi": "Bukti dukung yang disampaikan berupa:\n1. \"Daftar Arsip Aktif\" hasil pemberkasan dari arsip konvensional.\n2. Naskah dinas internal tentang penyampaian daftar arsip aktif.\n\nFormat pada daftar arsip aktif sekurang-kurangnya meliputi:\n1. Daftar Berkas:\na) unit pengolah\nb) nomor berkas\nc) kode klasifikasi\nd) uraian informasi berkas\ne) kurun waktu\nf) jumlah\ng) keterangan\n2. Daftar Isi Berkas:\na) nomor berkas\nb) nomor item arsip\nc) kode klasifikasi\nd) uraian informasi arsip\ne) tanggal\nf) jumlah\ng) keterangan\n\nApabila pada saat tahun pengawasan (contoh: 2025) format daftar arsip aktif belum sesuai ketentuan, unit kearsipan wajib menyesuaikan sesuai ketentuan pada tahun pengawasan berikutnya (contoh: 2026).\n\nRutinitas dilihat dalam kurun waktu 2 tahun terakhir dari tahun pengawasan (contoh: tahun pengawasan 2025, 2 tahun terakhir adalah 2024 dan 2023) harus melaporkan setiap tahun setelah selesai tahun anggaran.\n\nPenilaian untuk jawaban lebih tinggi dapat dilaksanakan apabila jawaban yang lebih rendah telah terpenuhi. Contoh: Apabila telah menyampaikan daftar arsip aktif, tetapi belum sesuai, maka penilaian berada di jawaban b.",
+         "dasar_hukum": "Pasal 42 Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum menyusun daftar arsip aktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah menyusun daftar arsip, tetapi belum sesuai ketentuan.",
+           "keterangan": "LIHAT KETENTUAN FORMAT"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah menyusun daftar arsip aktif yang terdiri dari daftar berkas dan daftar isi berkas sesuai ketentuan.",
+           "keterangan": "LIHAT KETENTUAN FORMAT"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah menyusun daftar arsip aktif yang terdiri dari daftar berkas dan daftar isi berkas sesuai ketentuan, tetapi belum menyampaikan kepada unit kearsipan secara rutin.",
+           "keterangan": "LIHAT KETENTUAN FORMAT"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah menyusun daftar arsip aktif yang terdiri dari daftar berkas dan daftar isi berkas sesuai ketentuan, serta menyampaikan kepada unit kearsipan secara rutin.",
+           "keterangan": "LIHAT KETENTUAN FORMAT"
+          }
+         ]
+        },
+        {
+         "kode": "1.3.B.4",
+         "no": 4,
+         "teks": "Arsip yang disimpan oleh unit pengolah tidak melewati retensi aktif sesuai Jadwal Retensi Arsip (JRA).",
+         "definisi": "Bukti dukung yang disampaikan berupa \"Daftar Arsip Aktif\" dengan tahun tertua, hasil pemberkasan dari arsip konvensional.\n\nPanduan perhitungan tahun:\n1. Akhir retensi aktif lebih dari 3 tahun: masa audit tahun 2024, tahun pada item arsip konvensional tertua 2020, 2019, 2018 dst.\n2. Akhir retensi aktif sampai dengan 3 tahun: masa audit tahun 2024, tahun pada item arsip konvensional tertua 2021.\n3. Akhir retensi aktif sampai dengan 2 tahun: masa audit tahun 2024, tahun pada item arsip konvensional tertua 2022.\n4. Akhir retensi aktif sampai dengan 1 tahun: masa audit tahun 2024, tahun pada item arsip konvensional tertua 2023.\n\nContoh, apabila unit pengolah memiliki:\nDaftar arsip aktif yang disusun pada tahun 2020, 2021, 2022, 2023, dan tahun 2024, maka daftar arsip aktif yang dijadikan sampel adalah yang disusun pada tahun 2020.\n\nSelanjutnya, pada daftar arsip aktif tersebut, terdapat sampel berkas dengan kondisi:\n1. berkas 1 memiliki akhir retensi aktif tidak melewati masa audit;\n2. berkas 2 memiliki akhir retensi aktif sampai dengan 2 tahun dari masa audit;\n3. berkas 3 memiliki akhir retensi aktif sampai dengan 1 tahun dari masa audit;\nmaka penilaian dilaksanakan terhadap sampel berkas 2 yang memiliki akhir retensi aktif sampai dengan 2 tahun dari masa audit (akhir retensi aktif dengan tahun tertua).\n\nApabila instansi belum memiliki JRA/baru memiliki sebagian JRA, maka retensi dihitung dengan mengambil sampel berkas dari daftar arsip inaktif lalu menyandingkannya dengan pedoman retensi arsip masing-masing urusan.",
+         "dasar_hukum": "JRA yang berlaku di masing-masing instansi.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Terdapat arsip yang disimpan dengan akhir retensi aktif lebih dari 3 tahun dari masa audit.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Terdapat arsip yang disimpan dengan akhir retensi aktif sampai dengan 3 tahun dari masa audit.",
+           "keterangan": "LIHAT PANDUAN PERHITUNGAN TAHUN"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Terdapat arsip yang disimpan dengan akhir retensi aktif sampai dengan 2 tahun dari masa audit.",
+           "keterangan": "LIHAT PANDUAN PERHITUNGAN TAHUN"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Terdapat arsip yang disimpan dengan akhir retensi aktif sampai dengan 1 tahun dari masa audit.",
+           "keterangan": "LIHAT PANDUAN PERHITUNGAN TAHUN"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Terdapat arsip yang disimpan dengan akhir retensi aktif tidak melebihi masa audit.",
+           "keterangan": "LIHAT PANDUAN PERHITUNGAN TAHUN"
+          }
+         ]
+        },
+        {
+         "kode": "1.3.B.5",
+         "no": 5,
+         "teks": "Unit pengolah menyimpan arsip aktif konvensional sesuai ketentuan.",
+         "definisi": "Bukti dukung berupa dokumentasi penyimpanan arsip aktif konvensional menggunakan folder, diberi guide/sekat, dan diletakkan di dalam filing cabinet.",
+         "dasar_hukum": "Keputusan Kepala ANRI Nomor 10 Tahun 2000 tentang Standar Folder dan Guide Arsip",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan penyimpanan arsip aktif konvensional sesuai ketentuan.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah melaksanakan penyimpanan arsip aktif konvensional sesuai ketentuan dengan memenuhi 1 kriteria penyimpanan.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah melaksanakan penyimpanan arsip aktif konvensional sesuai ketentuan dengan memenuhi 2 s.d. 3 kriteria penyimpanan.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah melaksanakan penyimpanan arsip aktif konvensional sesuai ketentuan dengan memenuhi 4 s.d. 5 kriteria penyimpanan.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah melaksanakan penyimpanan arsip aktif konvensional sesuai ketentuan dengan memenuhi seluruh kriteria penyimpanan.",
+           "keterangan": "LIHAT KRITERIA"
+          }
+         ]
+        },
+        {
+         "kode": "1.3.B.6",
+         "no": 6,
+         "teks": "Unit pengolah melaksanakan alih media arsip aktif sesuai dengan prioritas (berpotensi permananen berdasarkan JRA yang berlaku) dan ketentuan.",
+         "definisi": "Pembuktian dapat dilaksanakan pada saat verifikasi lapangan dengan melihat arsip yang tercantum pada daftar arsip aktif hasil alih media disimpan oleh unit pengolah.",
+         "dasar_hukum": "Pasal 49 ayat (4) Peraturan Pemerintah Nomor 28 tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan.\n\nKebijakan Alih Media yang berlaku di masing-masing instansi.",
+         "prasyarat": "Terdapat arsip aktif berpotensi permanen berdasarkan JRA yang berlaku.",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan alih media arsip aktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Merencanakan kegiatan alih media arsip aktif.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Melaksanakan alih media arsip aktif dengan memenuhi 1 s.d. 2 kriteria.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Melaksanakan alih media arsip aktif dengan memenuhi 3 kriteria.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Melaksanakan alih media arsip aktif dengan memenuhi seluruh kriteria.",
+           "keterangan": "LIHAT KRITERIA"
+          }
+         ]
+        },
+        {
+         "kode": "1.3.B.7",
+         "no": 7,
+         "teks": "Unit pengolah mengelola arsip vital.",
+         "definisi": "Bukti dukung berupa daftar arsip vital, baik sudah sesuai ketentuan maupun belum.",
+         "dasar_hukum": "Kebijakan Pengelolaan Arsip Vital yang berlaku di masing-masing instansi.",
+         "prasyarat": "Terdapat arsip vital di unit pengolah terkait.",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan pengelolaan arsip vital.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Melaksanakan identifikasi jenis arsip vital atau unit kearsipan telah berkoordinasi dengan unit pengolah terkait identifikasi jenis arsip vital di lingkungannya.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Melaksanakan pengelolaan arsip vital dengan memenuhi 1 kriteria.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Melaksanakan pengelolaan arsip vital dengan memenuhi 2 s.d. 3 kriteria.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Melaksanakan pengelolaan arsip vital dengan memenuhi seluruh kriteria.",
+           "keterangan": "LIHAT KRITERIA"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kode": "1.4",
+     "nama": "SUB-ASPEK PENYUSUTAN",
+     "bobot": 0.25,
+     "bobot_elektronik": 0.0,
+     "bagian": [
+      {
+       "kode": "A",
+       "nama": "BAGIAN ELEKTRONIK",
+       "media": "elektronik",
+       "pernyataan": [
+        {
+         "kode": "1.4.A.1",
+         "no": 1,
+         "teks": "Unit pengolah memindahkan arsip inaktif hasil pemberkasan pada aplikasi SRIKANDI/aplikasi sejenis SRIKANDI.",
+         "definisi": "INFORMASI\n-Yang dimaksud akun unit pengolah adalah akun kepala dinas;\n-Yang dimaksud akun Unit Kearsipan adalah akun Unit Kearsipan II di perangkat daerah;\n- Pelaksanaan Pemindahan dilaksanakan dari akun kepala dinas ke akun Unit Kearsipan II.\n\nBukti dukung yang disampaikan untuk kegiatan:\n1. Penyeleksian: tangkapan layar yang menunjukkan berkas arsip inaktif yang dipilih untuk dipindahkan melalui menu \"Pemberkasan Arsip Aktif\" tombol \"Usul Pemindahan\".\n2. Pengajuan: tangkapan layar yang menunjukkan telah mengajukan pemindahan arsip inaktif ke unit kearsipan melalui menu \"Pemindahan\" (dapat diperlihatkan detailnya pula).\n3. Persetujuan: tangkapan layar yang menunjukkan unit kearsipan telah menyetujui pemindahan arsip inaktif melalui menu \"Pemindahan\" (dapat diperlihatkan detailnya pula).\n4. Pengunggahan: tangkapan layar yang menunjukkan pengunggahan BA pemindahan arsip inaktif.\ndari akun Tata Usaha/Sekretaris/Pengelola Central FIle Unit Pengolah.\n\nBerita Acara dan Daftar Arsip Inaktif yang Dipindahkan harus ditandatangani oleh Pimpinan Unit Pengolah dan Pimpinan Unit Kearsipan.",
+         "dasar_hukum": "-",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan pemindahan arsip inaktif.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Proses penyeleksian berkas arsip inaktif untuk usul pindah.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Pengajuan berkas arsip inaktif hasil seleksi, beserta lampiran daftar arsip inaktif usul pindah ke unit kearsipan.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Persetujuan berkas arsip inaktif hasil seleksi, beserta lampiran daftar arsip inaktif usul pindah oleh unit kearsipan.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Pengunggahan berita acara pemindahan arsip dan daftar arsip inaktif yang dipindahkan oleh unit pengolah.",
+           "keterangan": ""
+          }
+         ],
+         "tidak_dinilai": true,
+         "catatan_penilaian": "Formulir resmi ASKI 2025 memberi tanda \"-\" pada butir ini — tidak masuk penilaian."
+        }
+       ]
+      },
+      {
+       "kode": "B",
+       "nama": "BAGIAN KONVENSIONAL",
+       "media": "konvensional",
+       "pernyataan": [
+        {
+         "kode": "1.4.B.1",
+         "no": 1,
+         "teks": "Unit pengolah memindahkan arsip inaktif konvensional sesuai dengan prosedur dalam kurun waktu 5 tahun terakhir.",
+         "definisi": "",
+         "dasar_hukum": "JRA yang berlaku di masing-masing instansi.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan pemindahan arsip inaktif konvensional sesuai dengan prosedur dalam kurun waktu 5 tahun terakhir.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah melaksanakan pemindahan arsip inaktif konvensional dengan memenuhi 1 prosedur dalam kurun waktu 5 tahun terakhir.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah melaksanakan pemindahan arsip inaktif konvensional dengan memenuhi 2 prosedur dalam kurun waktu 5 tahun terakhir.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah melaksanakan pemindahan arsip inaktif konvensional dengan memenuhi 3 s.d. 4 prosedur dalam kurun waktu 5 tahun terakhir.",
+           "keterangan": "LIHAT KRITERIA"
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah melaksanakan pemindahan arsip inaktif konvensional dengan memenuhi seluruh prosedur dalam kurun waktu 5 tahun terakhir.",
+           "keterangan": "LIHAT KRITERIA"
+          }
+         ]
+        },
+        {
+         "kode": "1.4.B.2",
+         "no": 2,
+         "teks": "Intensitas pemindahan arsip inaktif konvensional oleh unit pengolah dalam kurun waktu 5 tahun terakhir.",
+         "definisi": "Bukti dukung berupa berita acara pemindahan arsip inaktif yang telah ditandatangani oleh Pimpinan Unit Kearsipan dan Pimpinan Unit Pengolah, dalam kurun waktu 5 tahun terakhir (2020 s.d. 2024).\n\nUntuk setiap tahun, 1 kali kegiatan pemindahan arsip inaktif.\n\nApabila setiap tahun melaksanakan lebih dari 1 kali pemindahan arsip inaktif, maka hanya diambil 1 kali kegiatan.",
+         "dasar_hukum": "-",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum melaksanakan pemindahan arsip inaktif dalam kurun waktu 5 tahun terakhir.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Telah melaksanakan pemindahan arsip inaktif sebanyak 1 kali dalam kurun waktu 5 tahun terakhir.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Telah melaksanakan pemindahan arsip inaktif sebanyak 2 kali dalam kurun waktu 5 tahun terakhir.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Telah melaksanakan pemindahan arsip inaktif sebanyak 3 kali dalam kurun waktu 5 tahun terakhir.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Telah melaksanakan pemindahan arsip inaktif sebanyak 4 kali dalam kurun waktu 5 tahun terakhir.",
+           "keterangan": ""
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "2",
+   "nama": "ASPEK SUMBER DAYA KEARSIPAN",
+   "bobot": 0.3,
+   "sub": [
+    {
+     "kode": "2.1",
+     "nama": "SUB-ASPEK SUMBER DAYA MANUSIA KEARSIPAN",
+     "bobot": 0.5,
+     "bobot_elektronik": 1.0,
+     "bagian": [
+      {
+       "kode": "",
+       "nama": "",
+       "media": "umum",
+       "pernyataan": [
+        {
+         "kode": "2.1.1",
+         "no": 1,
+         "teks": "Ketersediaan arsiparis tersertifikasi pada unit pengolah.",
+         "definisi": "Bukti dukung berupa:\n1. Daftar arsiparis yang tersedia di unit pengolah dengan informasi yang meliputi:\na) nama;\nb) jabatan;\nc) pangkat/golongan;\nd) TMT jabatan terakhir; dan\ne) nomor sertifikat hasil sertifikasi (dilampirkan dokumennya).\n\nKeterangan terkait sertifikasi adalah sebagai berikut:\n1. Sertifikasi dapat berupa sertifikasi teknis atau sertifikasi dalam jabatan.\n2. Sertifikasi teknis tertentu dapat diikuti oleh arsiparis PNS dan P3K.\n3. Sertifikasi dalam kenaikan jabatan (pertama ke muda, muda ke madya) dapat diperhitungkan bagi arsiparis PNS, apabila belum mengikuti sertifikasi teknis.\n\nApabila arsiparis PNS dan P3K telah diusulkan mengikuti sertifikasi sebanyak 2 tahun berturut-turut, tetapi belum dipanggil ANRI, maka dapat dinilai di jawaban e.\n\nApabila telah terdapat arsiparis yang tersertifikasi walaupun jumlahnya belum seluruhnya, maka dapat dinilai di jawaban e (contoh: terdapat 1 dari 3 arsiparis pada unit pengolah telah tersertifikasi, maka dinilai di jawaban e).\n\nApabila pada perangkat daerah tersebut memiliki arsiparis, maka dianggap telah memiliki arsiparis pada unit pengolah.",
+         "dasar_hukum": "1. Peraturan Kepala ANRI Nomor 6 Tahun 2016 tentang Pedoman Sertifikasi Jabatan Fungsional Arsiparis.\n2. Peraturan Kepala ANRI Nomor 11 Tahun 2009 tentang Pedoman Umum Akreditasi dan Sertifikasi Kearsipan.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum tersedia arsiparis.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Mengusulkan pengadaan arsiparis.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Tidak tersedia arsiparis, tetapi tersedia pengelola arsip yang ditetapkan melalui surat tugas/surat keputusan.",
+           "keterangan": "JIKA MEMILIH PERNYATAAN INI, MAKA WAJIB MENGISI PERNYATAAN PADA NOMOR 3 (1.3.SUB-ASPEK SUMBER DAYA MANUSIA KEARSIPAN)"
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Tersedia arsiparis pada unit pengolah, tetapi belum terdapat arsiparis yang telah tersertifikasi.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Tersedia arsiparis pada unit pengolah dan terdapat arsiparis yang telah tersertifikasi.",
+           "keterangan": ""
+          }
+         ]
+        },
+        {
+         "kode": "2.1.2",
+         "no": 2,
+         "teks": "Jumlah arsiparis pada unit pengolah yang telah tersertifikasi.",
+         "definisi": "Bukti dukung dapat berupa:\n1. Daftar arsiparis sama seperti yang digunakan di nomor sebelumnya (1.3. Sub-Aspek Sumber Daya Manusia Kearsiapan, Nomor 1).\n2. Pengusulan: dokumen pengusulan sertifikasi dari unit dengan fungsi kepegawaian (disampaikan apabila baru mencapai proses usulan).\n3. Proses sertifikasi: dokumen surat perintah/tugas/dokumen sejenis yang menunjukkan keikutsertaan dalam sertifikasi kearsipan.\n4. Mengikuti dan lulus: dokumen sertifikat hasil sertifikasi arsiparis.\n\nKeterangan terkait sertifikasi adalah sebagai berikut:\n1. Sertifikasi dapat berupa sertifikasi teknis atau sertifikasi dalam jabatan.\n2. Sertifikasi teknis tertentu dapat diikuti oleh arsiparis PNS dan P3K.\n3. Sertifikasi dalam jabatan dapat diperhitungkan bagi arsiparis PNS, apabila belum mengikuti sertifikasi teknis.\n4. Apabila arsiparis PNS baru menduduki jabatan kurang dari 1 tahun dan pangkat kurang dari 2 tahun sehingga belum berkesempatan mengikuti sertifikasi, maka tidak menjadi populasi.\n\nApabila nomor sebelumnya (1.3. Sub-Aspek Sumber Daya Manusia Kearsiapan, Nomor 1):\n1. Berada di jawaban d, maka pada nomor ini dapat berada di jawaban a/b/c.\n2. Berada di jawaban e, maka pada nomor ini dapat berada di jawaban d/e.",
+         "dasar_hukum": "1. Peraturan Kepala ANRI Nomor 6 Tahun 2016 tentang Pedoman Sertifikasi Jabatan Fungsional Arsiparis.\n2. Peraturan Kepala ANRI Nomor 11 Tahun 2009 tentang Pedoman Umum Akreditasi dan Sertifikasi Kearsipan.",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Belum terdapat arsiparis yang telah tersertifikasi.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Mengusulkan sertifikasi arsiparis pada unit pengolah melalui unit dengan fungsi pengembangan kompetensi.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Arsiparis pada unit pengolah dalam proses sertifikasi arsiparis.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Sebagian arsiparis pada unit pengolah telah mengikuti dan lulus sertifikasi arsiparis.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Seluruh arsiparis pada unit pengolah telah mengikuti dan lulus sertifikasi arsiparis.",
+           "keterangan": ""
+          }
+         ]
+        },
+        {
+         "kode": "2.1.3",
+         "no": 3,
+         "teks": "Kompetensi teknis pengelola arsip pada unit pengolah.",
+         "definisi": "Bukti dukung dapat berupa:\n1. Daftar pengelola arsip yang tersedia di unit pengolah.\n2. Pengusulan: dokumen pengusulan pendidikan dan pelatihan (diklat) teknis kearsipan dari unit dengan fungsi kepegawaian.\n3. Pemanggilan/kepastian: dokumen surat dinas yang menunjukkan pemanggilan peserta/pemberian jadwal/aturan diklat teknis kearsipan.\n4. Proses diklat teknis: dokumen surat perintah/tugas/dokumen sejenis yang menunjukkan keikutsertaan dalam diklat teknis kearsipan.\n5. Mengikuti dan lulus: surat tanda tamat diklat teknis kearsipan.\n\nPendidikan dan pelatihan yang diselenggarakan oleh penyelenggara selain ANRI, wajib telah terakreditasi oleh ANRI.",
+         "dasar_hukum": "Pasal 21 ayat (3) Peraturan Pemerintah Nomor 28 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 43 Tahun 2009 tentang Kearsipan: \"Pendidikan dan pelatihan teknis kearsipan pengelola arsip diikuti oleh pegawai negeri atau pegawai lainnya yang akan atau telah menduduki jabatan yang fungsi, tugas, dan tanggung jawabnya melaksanakan kegiatan kearsipan\".",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Pengelola arsip belum memenuhi kompetensi.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Pengelola arsip telah diusulkan untuk mengikuti pendidikan dan pelatihan teknis kearsipan ke unit terkait di lingkungan pemerintah daerah",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Pengelola arsip telah mendapatkan kepastian untuk mengikuti pendidikan dan pelatihan teknis kearsipan.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Pengelola arsip sedang mengikuti pendidikan dan pelatihan teknis kearsipan.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Pengelola arsip telah mengikuti dan lulus pendidikan dan pelatihan teknis kearsipan.",
+           "keterangan": ""
+          }
+         ],
+         "berlaku_bila": {
+          "kode": "2.1.1",
+          "opsi": "c"
+         },
+         "catatan_penilaian": "Dinilai hanya bila butir 2.1.1 dijawab \"c\" (tidak tersedia arsiparis, tetapi tersedia pengelola arsip)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kode": "2.2",
+     "nama": "SUB-ASPEK SARANA DAN PRASARANA",
+     "bobot": 0.5,
+     "bobot_elektronik": 0.0,
+     "bagian": [
+      {
+       "kode": "B",
+       "nama": "BAGIAN KONVENSIONAL",
+       "media": "konvensional",
+       "pernyataan": [
+        {
+         "kode": "2.2.B.1",
+         "no": 1,
+         "teks": "Ketersediaan sarana penyimpanan arsip aktif konvensional sesuai dengan kriteria.",
+         "definisi": "",
+         "dasar_hukum": "",
+         "prasyarat": "",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Sarana penyimpanan arsip aktif konvensional belum sesuai kriteria.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Terdapat 1 sarana penyimpanan arsip aktif konvensional memenuhi kriteria.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Terdapat 2 sarana penyimpanan arsip aktif konvensional memenuhi kriteria.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Terdapat 3 sarana penyimpanan arsip aktif konvensional memenuhi kriteria.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Seluruh sarana penyimpanan arsip aktif konvensional memenuhi kriteria.",
+           "keterangan": ""
+          }
+         ]
+        },
+        {
+         "kode": "2.2.B.2",
+         "no": 2,
+         "teks": "Unit pengolah menyimpan arsip aktif konvensional kartografi dan/atau kearsitekturan, serta/atau media baru foto menggunakan sarana penyimpanan yang sesuai.",
+         "definisi": "Bukti dukung berupa dokumentasi penyimpanan arsip aktif konvensional kartografi/kearsitekturan/media baru foto cetak.\n\nBerikut merupakan sarana penyimpanan:\n1. arsip kartografi: laci baja horizontal filing cabinet.\n2. arsip kearsitekturan: laci baja horizontal filing cabinet.\n3. arsip foto: amplop yang diletakkan pada rak baja.",
+         "dasar_hukum": "Keputusan Kepala ANRI Nomor 12 Tahun 2000 tentang Standar Penyimpanan Fisik Arsip",
+         "prasyarat": "Terdapat arsip aktif konvensional kartografi dan/atau kearsitekturan, serta/atau media baru foto.",
+         "opsi": [
+          {
+           "huruf": "a",
+           "level": 0,
+           "skor": 0,
+           "teks": "Arsip aktif konvensional kartografi dan/atau kearsitekturan, serta/atau media baru foto belum disimpan menggunakan sarana yang sesuai.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "b",
+           "level": 1,
+           "skor": 20,
+           "teks": "Sebanyak lebih dari 0% s.d. 50% arsip aktif konvensional kartografi dan/atau kearsitekturan, serta/atau media baru foto disimpan menggunakan sarana yang sesuai.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "c",
+           "level": 2,
+           "skor": 50,
+           "teks": "Sebanyak lebih dari 50% s.d. 70% arsip aktif konvensional kartografi dan/atau kearsitekturan, serta/atau media baru foto disimpan menggunakan sarana yang sesuai.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "d",
+           "level": 3,
+           "skor": 70,
+           "teks": "Sebanyak lebih dari 70% s.d. 90% arsip aktif konvensional kartografi dan/atau kearsitekturan, serta/atau media baru foto disimpan menggunakan sarana yang sesuai.",
+           "keterangan": ""
+          },
+          {
+           "huruf": "e",
+           "level": 4,
+           "skor": 100,
+           "teks": "Sebanyak lebih dari 90% s.d. 100% arsip aktif konvensional kartografi dan/atau kearsitekturan, serta/atau media baru foto disimpan menggunakan sarana yang sesuai.",
+           "keterangan": ""
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

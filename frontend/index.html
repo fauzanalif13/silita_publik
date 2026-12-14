@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <title>SILITA — Sistem Informasi Internal Lingkup Tamalanrea</title>
+    <meta
+      name="description"
+      content="SILITA — Sistem Informasi Internal Lingkup Tamalanrea, Kecamatan Tamalanrea Kota Makassar."
+    />
+
+    <!-- Ikon ------------------------------------------------------------ -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+    <link rel="mask-icon" href="/favicon.svg" color="#1E2A8C" />
+
+    <!-- PWA: dapat dipasang ke layar utama (Android/iOS/desktop) ---------- -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <!-- Warna bilah status. Nilainya diperbarui oleh applyTheme() mengikuti
+         tombol terang/gelap, sehingga bilah status menyatu dengan topbar. -->
+    <meta name="theme-color" content="#FFFFFF" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="SILITA" />
+    <meta name="application-name" content="SILITA" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- Pratinjau tautan (WhatsApp/Telegram — kanal utama koordinasi) ----- -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SILITA" />
+    <meta property="og:title" content="SILITA — Sistem Informasi Internal Lingkup Tamalanrea" />
+    <meta
+      property="og:description"
+      content="Persuratan, kearsipan, kepegawaian, dan CMS website Kecamatan Tamalanrea dalam satu aplikasi."
+    />
+    <meta property="og:image" content="/icons/icon-512.png" />
+    <meta name="twitter:card" content="summary" />
+
+    <!-- Layar awal (splash) sebelum React termuat. Dihapus oleh main.tsx.
+         Tanpa ini, membuka aplikasi terpasang menampilkan layar kosong
+         selama beberapa ratus milidetik — terasa seperti gagal membuka. -->
+    <style>
+      #silita-boot {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        background: #f6f8fd;
+      }
+      html.dark #silita-boot { background: #0b1222; }
+      #silita-boot img { width: 64px; height: 64px; }
+      #silita-boot span {
+        width: 26px;
+        height: 26px;
+        border: 3px solid rgb(30 42 140 / 0.18);
+        border-top-color: #1e2a8c;
+        border-radius: 50%;
+        animation: silita-spin 0.8s linear infinite;
+      }
+      html.dark #silita-boot span {
+        border-color: rgb(255 255 255 / 0.15);
+        border-top-color: #818cf8;
+      }
+      @keyframes silita-spin { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) {
+        #silita-boot span { animation-duration: 2s; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="silita-boot" role="status" aria-label="Memuat SILITA">
+      <img src="/icons/logo-kct-96.png" alt="" width="64" height="64" />
+      <span></span>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

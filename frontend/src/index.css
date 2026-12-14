@@ -1,0 +1,561 @@
+@import "tailwindcss";
+
+/* Wajib di Tailwind v4: buat varian `dark:` mengikuti class `.dark` pada
+   <html> (di-set oleh useTheme/ThemeToggle), BUKAN prefers-color-scheme OS.
+   Tanpa ini, utilitas `dark:*` mengikuti setelan OS sementara variabel warna
+   (html.dark) mengikuti tombol tema → login/landing tampak "aneh" saat kedua
+   sumber ini tidak sinkron (mis. teks terang di atas kartu putih). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* =====================================================================
+   SILITA — Sistem Informasi Internal Lingkup Tamalanrea
+   Tema sinkron dengan tamalanreakec.makassarkota.go.id & pelayanan:
+   Navy (logo) + Amber/Kuning, putih dominan — fresh & clean.
+   ===================================================================== */
+@theme {
+  /* Primary — Biru Tua / Navy dari logo Kecamatan */
+  --color-primary: #1E2A8C;
+  --color-primary-light: #3A4BC4;
+  --color-primary-subtle: #E7EBFA;
+  --color-primary-dark: #141E66;
+
+  /* Secondary — Kuning / Amber dari logo */
+  --color-secondary: #F5A623;
+  --color-secondary-light: #FBBF24;
+  --color-secondary-dark: #D4870C;
+  --color-secondary-subtle: #FEF3C7;
+
+  /* Accent (gradient amber) */
+  --color-accent-start: #FBBF24;
+  --color-accent-end: #F59E0B;
+
+  /* Background & Surface */
+  --color-background: #FFFFFF;
+  --color-surface: #F6F8FD;
+  --color-surface-alt: #F1F5F9;
+
+  /* Text */
+  --color-text-primary: #1E293B;
+  --color-text-secondary: #64748B;
+  --color-text-inverse: #FFFFFF;
+
+  /* Border */
+  --color-border: #E2E8F0;
+  --color-border-focus: #F5A623;
+
+  /* Status */
+  --color-success: #10B981;
+  --color-success-light: #D1FAE5;
+  --color-warning: #F59E0B;
+  --color-warning-light: #FEF3C7;
+  --color-info: #3B82F6;
+  --color-info-light: #DBEAFE;
+  --color-error: #EF4444;
+  --color-error-light: #FEE2E2;
+
+  /* Bayangan berjenjang — dipakai kartu, popover, dan lapisan melayang.
+     Nilainya bernuansa navy (bukan hitam) agar menyatu dengan palet. */
+  --shadow-card: 0 1px 2px -1px rgb(30 42 140 / 0.08);
+  --shadow-raised: 0 10px 28px -16px rgb(30 42 140 / 0.28);
+  --shadow-overlay: 0 24px 60px -24px rgb(15 23 42 / 0.45);
+
+  /* ---------------------------------------------------------------------
+     HURUF
+
+     Sebelumnya baris ini diawali "Inter" — padahal Inter TIDAK PERNAH dimuat:
+     tidak ada @font-face, tautan Google Fonts, maupun paketnya. Hasilnya
+     setiap peramban diam-diam jatuh ke huruf sistem, dan janji "Inter" itu
+     hanya menutupi kenyataan bahwa tampilan SILITA memang mengikuti huruf
+     bawaan tiap perangkat.
+
+     Sekarang tumpukan ini ditulis apa adanya: huruf antarmuka bawaan sistem —
+     SF Pro di iPhone/Mac, Roboto di Android, Segoe UI Variable di Windows.
+     Nol kilobita diunduh, tampil seketika tanpa kedipan huruf (FOUT), dan
+     ukurannya sudah dioptimalkan tiap vendor untuk layarnya sendiri.
+
+     Ingin satu huruf yang sama persis di semua meja kerja? Pasang Inter
+     sebagai berkas milik sendiri (`npm i @fontsource-variable/inter`, lalu
+     `import '@fontsource-variable/inter'` di main.tsx) dan kembalikan
+     "InterVariable", "Inter" ke depan daftar ini — ±40 KB sekali unduh, ikut
+     tersimpan di cache PWA.
+     --------------------------------------------------------------------- */
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Text",
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* =====================================================================
+   VARIABEL TATA LETAK
+   --------------------------------------------------------------------- */
+:root {
+  /* Jarak lapisan melayang (penanda luring, ajakan muat ulang) dari tepi
+     bawah. Dinaikkan otomatis saat navigasi bawah ponsel tampil. */
+  --silita-bottom-offset: 0.75rem;
+  /* Tinggi navigasi bawah ponsel. Dipakai bilah `sticky bottom-0` (SaveBar,
+     AuditSimpanBar) supaya tombol Simpan tidak tersembunyi di baliknya. */
+  --silita-bottom-nav: 0px;
+  /* Tinggi topbar dasbor — dipakai untuk perhitungan `sticky` tabel. */
+  --silita-topbar: 4rem;
+  /* Warna penutup bayangan gulir mendatar (lihat `table-scroll`). */
+  --scroll-x-bg: var(--color-background);
+}
+
+body.has-bottom-nav {
+  --silita-bottom-offset: 4.75rem;
+  --silita-bottom-nav: calc(3.75rem + env(safe-area-inset-bottom));
+}
+
+@media (min-width: 1024px) {
+  body.has-bottom-nav {
+    --silita-bottom-offset: 0.75rem;
+    --silita-bottom-nav: 0px;
+  }
+}
+
+/* =====================================================================
+   UTILITAS AMAN-AREA (poni & garis beranda iPhone)
+   ---------------------------------------------------------------------
+   Saat SILITA dipasang sebagai aplikasi, halaman menggunakan SELURUH layar —
+   termasuk area di balik poni dan garis beranda. Tanpa utilitas ini, tombol
+   paling bawah tertutup garis beranda dan topbar tertimpa poni.
+   Dibuat dengan `@utility` agar bisa dipakai bersama varian (`sm:`, `lg:`).
+   ===================================================================== */
+@utility pt-safe { padding-top: env(safe-area-inset-top); }
+@utility pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+@utility pl-safe { padding-left: env(safe-area-inset-left); }
+@utility pr-safe { padding-right: env(safe-area-inset-right); }
+@utility px-safe {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+/* Varian "minimal": pakai jarak bawaan, tapi tidak pernah kurang dari
+   area aman. Inilah yang dipakai topbar & bilah bawah. */
+@utility pt-safe-4 { padding-top: max(1rem, env(safe-area-inset-top)); }
+@utility pb-safe-4 { padding-bottom: max(1rem, env(safe-area-inset-bottom)); }
+@utility mb-safe { margin-bottom: env(safe-area-inset-bottom); }
+
+/* =====================================================================
+   KEBIJAKAN GULIR MENDATAR SILITA
+   ---------------------------------------------------------------------
+   Satu aturan, dua tingkat:
+
+   1. HALAMAN tidak pernah boleh digeser mendatar. Navigasi halaman hanya
+      atas–bawah; begitu halaman ikut bergeser, topbar & navigasi bawah yang
+      menempel pada LAYAR terlihat "meleset" dari isinya (lihat `overflow-x:
+      clip` pada <html> di bawah).
+   2. KOMPONEN yang isinya memang lebar — grid kalender, tabel persuratan,
+      bilah tab audit — boleh digeser SENDIRI di dalam batas kartunya.
+
+   Wadah komponen semacam itu memakai `table-scroll`. Selain menggeser, ia
+   memberi AFORDANSI: bayangan tipis muncul di tepi yang masih menyimpan isi
+   dan hilang sendiri begitu gulir mentok — pengguna jadi tahu ada yang bisa
+   digeser tanpa perlu menebak.
+
+   Caranya murni CSS (tanpa JavaScript, tanpa pengamat gulir): dua gradien
+   "penutup" ikut bergerak bersama isi (`background-attachment: local`)
+   sehingga menutupi bayangan saat berada di ujung, sementara dua bayangan di
+   belakangnya diam menempel pada wadah (`scroll`).
+
+   `--scroll-x-bg` harus sama dengan warna latar wadahnya, jika tidak penutup
+   itu terlihat sebagai pita warna. Bawaannya warna kartu; wadah yang duduk di
+   atas permukaan lain menimpanya sendiri, mis.
+   `[--scroll-x-bg:var(--color-surface)]`.
+
+   PILIH DULU MEMBUNGKUS KE BARIS BERIKUTNYA. Untuk deretan tombol, chip,
+   atau kolom filter, `flex-wrap` hampir selalu lebih baik daripada gulir:
+   seluruh isi langsung terlihat tanpa perlu digeser. Gulir mendatar hanya
+   untuk isi yang memang tidak boleh dipatahkan barisnya — tabel dan kalender.
+   ===================================================================== */
+@utility table-scroll {
+  overflow-x: auto;
+
+  /* Gesekan di area ini HANYA menggulir — tidak pernah berubah jadi cubitan
+     yang memperbesar halaman. Penting: begitu halaman ter-zoom, viewport yang
+     terlihat menjadi lebih sempit daripada viewport tata letak, dan elemen
+     `position: fixed` — navigasi bawah — ikut tergeser keluar layar. Wadah
+     lebar seperti kalender & tabel adalah tempat jari paling sering menggeser,
+     jadi di sinilah pembatasan itu paling berguna. `pan-y` tetap disertakan
+     supaya halaman masih bisa digulir atas-bawah dari atas tabel. */
+  touch-action: pan-x pan-y;
+  /* `overscroll-x: contain` mencegah gesekan di tabel memicu "geser untuk
+     kembali" pada browser ponsel — kesalahan yang sering terjadi di iOS. */
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+
+  /* Ditulis sebagai properti `background-*` satuan, BUKAN pintasan
+     `background`, agar warna latar milik elemen (mis. `Card`) tidak terhapus. */
+  background-image:
+    linear-gradient(to right, var(--scroll-x-bg), color-mix(in oklab, var(--scroll-x-bg) 0%, transparent)),
+    linear-gradient(to left, var(--scroll-x-bg), color-mix(in oklab, var(--scroll-x-bg) 0%, transparent)),
+    linear-gradient(to right, color-mix(in oklab, var(--color-text-primary) 17%, transparent), color-mix(in oklab, var(--color-text-primary) 0%, transparent)),
+    linear-gradient(to left, color-mix(in oklab, var(--color-text-primary) 17%, transparent), color-mix(in oklab, var(--color-text-primary) 0%, transparent));
+  background-position: left center, right center, left center, right center;
+  background-repeat: no-repeat;
+  background-size: 28px 100%, 28px 100%, 13px 100%, 13px 100%;
+  background-attachment: local, local, scroll, scroll;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Ponsel: cegah perputaran teks otomatis saat layar diputar. */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+
+  /*
+    JARING PENGAMAN LUAPAN MENDATAR.
+
+    Begitu SATU elemen lebih lebar dari layar, SELURUH halaman jadi bisa
+    digeser ke samping. Efeknya tidak berhenti pada elemen itu: navigasi bawah
+    dan topbar menempel pada LAYAR (position: fixed/sticky), sementara isi
+    halaman bergeser — sehingga keduanya terlihat "meleset" dan tata letak
+    ponsel tampak rusak seluruhnya.
+
+    `clip` menghentikan penggeseran itu. Ia BUKAN pengganti tata letak yang
+    benar: isi yang meluap akan terpotong dan tidak bisa dijangkau. Konten yang
+    memang lebar (tabel persuratan, grid kalender) karena itu harus tetap
+    diletakkan di dalam wadah `table-scroll` agar bisa digeser sendiri.
+
+    Dipakai `clip`, bukan `hidden`: `hidden` mengubah elemen menjadi wadah
+    gulir dan akan merusak `position: sticky` pada topbar & bilah Simpan.
+  */
+  overflow-x: clip;
+}
+
+/*
+  `truncate` (potong + elipsis) TIDAK bekerja di dalam item flex/grid tanpa
+  `min-width: 0`.
+
+  Sebabnya halus: `truncate` menyetel `white-space: nowrap`, sehingga lebar
+  min-content elemen menjadi sepanjang SELURUH teks. Item flex/grid punya
+  `min-width: auto` — yaitu min-content. Akibatnya elemen itu justru MELEBARKAN
+  wadahnya sampai sepanjang teks, kebalikan dari yang diinginkan: judul kegiatan
+  yang panjang menarik kartunya memanjang ke kanan melewati layar.
+
+  Menetapkan `min-width: 0` pada `.truncate` sendiri membuatnya aman di mana pun
+  ia menjadi item flex/grid — tanpa perlu mengingat menambahkan `min-w-0` satu
+  per satu. (Untuk elemen blok biasa, nilai ini memang sudah efektif nol,
+  sehingga tidak ada yang berubah.)
+
+  Aturan ini ditulis di luar `@layer`, jadi ia menang atas utilitas Tailwind
+  yang berada di dalam layer.
+*/
+.truncate {
+  min-width: 0;
+}
+
+/* Kontrol formulir & media tidak boleh melebihi wadahnya. `input[type=date]`
+   adalah pelanggar tersering: lebar bawaannya mengikuti "dd/mm/yyyy" beserta
+   ikon kalender, dan pada layar sentuh ukurannya 16px. */
+input,
+select,
+textarea,
+img,
+video,
+canvas {
+  max-width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  /* Kilat abu-abu bawaan Android saat menyentuh tombol digantikan oleh
+     status `active:` milik komponen — lebih rapi dan konsisten. */
+  -webkit-tap-highlight-color: transparent;
+
+  /*
+    PENGAMAN TAMPILAN PONSEL.
+
+    Isi dasbor didominasi teks yang diketik pengguna: nomor surat, alamat
+    email, tautan, nama pejabat bergelar panjang. Bila sebuah "kata" lebih
+    lebar dari layar, perilaku bawaan CSS adalah MELEBARKAN halaman — bukan
+    memotong kata — sehingga halaman bisa digeser jauh ke kanan mengikuti
+    panjang teks tersebut.
+
+    `overflow-wrap: break-word` diwariskan ke seluruh elemen dan hanya bekerja
+    saat kata memang tidak muat, jadi teks normal tidak berubah sama sekali.
+  */
+  overflow-wrap: break-word;
+}
+
+/* Judul & paragraf: hindari satu kata tertinggal sendirian di baris terakhir. */
+h1, h2, h3, h4 { text-wrap: balance; }
+p { text-wrap: pretty; }
+
+/* Angka sejajar pada tabel — nomor surat, tanggal, dan jumlah jadi mudah
+   dibandingkan antarbaris. */
+table { font-variant-numeric: tabular-nums; }
+
+/* =====================================================================
+   FORMULIR DI LAYAR SENTUH
+   ---------------------------------------------------------------------
+   Safari iOS MEMPERBESAR halaman setiap kali kursor masuk ke kolom isian
+   yang ukurannya di bawah 16px — halaman lalu tertinggal dalam keadaan
+   ter-zoom. Ukuran 16px pada perangkat sentuh menghilangkan perilaku itu.
+   Komponen yang memang menetapkan ukurannya sendiri (mis. `inputClass`)
+   sudah memakai pola `text-base sm:text-sm` dengan alasan yang sama.
+   ===================================================================== */
+@media (pointer: coarse) {
+  input:not([type='checkbox']):not([type='radio']):not([type='range']),
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+
+/* Target sentuh minimum.
+   TIDAK dipaksakan ke semua <button>: banyak tombol SILITA sebenarnya tautan
+   teks di tengah kalimat ("Hapus field", "Bersihkan filter"), dan memberi
+   tinggi 40px pada elemen sebaris justru merenggangkan paragraf.
+   Yang diberi ukuran di sini hanyalah kontrol yang memang berbentuk kotak;
+   tombol berbentuk kotak mendapat tingginya dari komponen bersama
+   (PrimaryButton, SecondaryButton, dan kawan-kawan di components/ui.tsx). */
+@media (pointer: coarse) {
+  select,
+  input[type='date'],
+  input[type='time'],
+  input[type='file'] {
+    min-height: 44px;
+  }
+  input[type='checkbox'],
+  input[type='radio'] {
+    min-width: 1.15rem;
+    min-height: 1.15rem;
+  }
+}
+
+/* =====================================================================
+   FOKUS PAPAN KETIK
+   Cincin fokus yang konsisten di seluruh aplikasi — sebelumnya beberapa
+   tombol tidak menampilkan penanda fokus sama sekali.
+   ===================================================================== */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+/* Kartu dengan efek hover halus — hanya pada perangkat yang benar-benar
+   punya penunjuk (di ponsel, `:hover` menempel setelah ketukan). */
+.card-hover { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+@media (hover: hover) and (pointer: fine) {
+  .card-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-raised);
+  }
+}
+
+/* Gradient amber untuk aksen/button utama */
+.gradient-accent {
+  background: linear-gradient(135deg, var(--color-accent-start), var(--color-accent-end));
+}
+
+/* Gradient navy untuk hero */
+.gradient-navy {
+  background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 55%, var(--color-primary-light) 100%);
+}
+
+/* Latar halaman login — solid, tanpa transparansi.
+   Light: permukaan terang & bersih. Dark: navy gelap.
+   (Catatan: `gradient-navy` adalah CSS class biasa, BUKAN utility Tailwind,
+   sehingga tidak bisa dipakai lewat varian `dark:` — gunakan kelas ini.) */
+.login-bg {
+  background-color: var(--color-surface);
+}
+html.dark .login-bg {
+  background: linear-gradient(135deg, #070B18 0%, #0F1633 55%, #1B245C 100%);
+}
+
+/* Sidebar dashboard — navy dalam yang tenang.
+   Versi sebelumnya menumpuk garis diagonal berulang DAN kisi titik di atas
+   gradien. Dua tekstur itu masing-masing hanya 3–8% opasitas, tetapi di
+   belakang daftar menu yang panjang hasilnya terbaca sebagai "berisik" —
+   mata menangkap pola yang bergerak saat menu digulir. Kini tinggal satu
+   gradien datar plus satu cahaya lembut di puncak: kedalaman tetap ada,
+   tanpa pola yang bersaing dengan teks menu. */
+.sidebar-modern {
+  background-color: #0A0F1E;
+  background-image:
+    radial-gradient(120% 55% at 50% -10%, rgba(99, 130, 255, 0.16) 0%, transparent 70%),
+    linear-gradient(168deg, #0B1122 0%, #0D1630 58%, #131E42 100%);
+}
+html.dark .sidebar-modern {
+  background-image:
+    radial-gradient(120% 55% at 50% -10%, rgba(99, 130, 255, 0.12) 0%, transparent 70%),
+    linear-gradient(168deg, #05070F 0%, #090F24 58%, #0D1533 100%);
+}
+
+::selection {
+  background: var(--color-secondary-subtle);
+}
+
+/* =====================================================================
+   BILAH GULIR
+   Ramping & mengikuti tema; di macOS/iOS tetap memakai bilah bawaan.
+   ===================================================================== */
+@media (pointer: fine) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in oklab, var(--color-text-secondary) 45%, transparent) transparent;
+  }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb {
+    background-color: color-mix(in oklab, var(--color-text-secondary) 35%, transparent);
+    border: 3px solid transparent;
+    background-clip: content-box;
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: color-mix(in oklab, var(--color-text-secondary) 60%, transparent);
+  }
+}
+
+/* =====================================================================
+   KERANGKA MEMUAT (skeleton) — dipakai saat potongan rute sedang diunduh.
+   ===================================================================== */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-surface-alt);
+}
+.skeleton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in oklab, var(--color-background) 70%, transparent),
+    transparent
+  );
+  animation: silita-shimmer 1.4s infinite;
+}
+@keyframes silita-shimmer {
+  100% { transform: translateX(100%); }
+}
+
+/* =====================================================================
+   GERAK HALAMAN
+   ---------------------------------------------------------------------
+   Perpindahan antarhalaman dulu terjadi seketika: satu bingkai halaman lama,
+   bingkai berikutnya halaman baru. Tanpa jeda, mata kehilangan jejak apa yang
+   berubah — terasa "patah", terutama di ponsel. Peredupan 180 ms dengan
+   dorongan 6px memberi arah pada perpindahan itu.
+
+   Sengaja TANPA library animasi: satu keyframe CSS, nol kilobita JavaScript.
+   Pengguna yang mematikan animasi di setelan sistem otomatis dilewati oleh
+   aturan `prefers-reduced-motion` di atas.
+   ===================================================================== */
+@keyframes silita-page-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.page-enter {
+  /*
+    `backwards`, BUKAN `both` — dan ini bukan kosmetik.
+
+    Keyframes di atas menganimasikan `transform`. Dengan `both`, animasinya
+    tetap berstatus "mengisi" SELAMANYA setelah selesai, sehingga Chrome terus
+    memperlakukan elemen ini sebagai pemilik transform. Akibatnya elemen ini
+    menjadi CONTAINING BLOCK bagi seluruh keturunan `position: fixed` di
+    dalamnya — lapisan yang seharusnya menempel pada LAYAR justru menempel pada
+    KOTAK HALAMAN.
+
+    Gejalanya halus dan menyesatkan: pada halaman sepanjang 3000px, lapisan
+    dengan `inset:0; bottom:0` mendarat 2590px DI BAWAH layar — tidak terlihat
+    sama sekali — sementara latar gelapnya ikut membesar seukuran halaman
+    sehingga hanya area isi yang meredup, topbar dan navigasi bawah tidak.
+    Terukur di Chrome: dengan `both` panel mendarat di top 2590, dengan
+    `backwards` di top 354 (benar).
+
+    `backwards` memberi efek yang SAMA PERSIS — keadaan awal keyframes tetap
+    diterapkan sebelum animasi mulai, yang memang satu-satunya alasan `both`
+    dipakai — tanpa menyisakan transform yang mengisi setelah animasi habis.
+
+    Karena itu jangan kembalikan ke `both`/`forwards`, dan jangan mengganti
+    `transform` dengan properti `translate:` (sama-sama merusak). Bila suatu
+    saat butuh animasi yang menetap, pakai properti yang tidak membuat
+    containing block (mis. `opacity` saja).
+  */
+  animation: silita-page-in 0.18s ease-out backwards;
+}
+
+/* Baris tabel menyala halus saat ditunjuk — membantu mata mengikuti satu
+   baris panjang sampai ke kolom terakhir. Hanya pada perangkat berpenunjuk;
+   di layar sentuh `:hover` justru menempel setelah ketukan. */
+@media (hover: hover) and (pointer: fine) {
+  .table-scroll tbody tr {
+    transition: background-color 0.12s ease;
+  }
+  .table-scroll tbody tr:hover {
+    background-color: color-mix(in oklab, var(--color-surface) 65%, transparent);
+  }
+}
+
+/* Halaman terkunci saat sidebar/modal terbuka — mencegah latar ikut tergulir
+   di belakang lapisan (masalah klasik di iOS). */
+body.scroll-locked {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+/* =====================================================================
+   DARK MODE — override variabel warna saat <html class="dark">.
+   Semua komponen memakai var(--color-*) sehingga otomatis mengikuti.
+   Selaras dengan tema gelap pelayanan.tamalanreakec_web.
+   ===================================================================== */
+html.dark {
+  --color-primary: #6366F1;
+  --color-primary-light: #818CF8;
+  --color-primary-subtle: #1E293B;
+  --color-primary-dark: #0B1020;
+
+  --color-background: #0F172A;
+  --color-surface: #0B1222;
+  --color-surface-alt: #1E293B;
+
+  --color-text-primary: #E2E8F0;
+  --color-text-secondary: #94A3B8;
+
+  --color-border: #2A3854;
+  --color-border-focus: #F5A623;
+
+  --shadow-card: 0 1px 2px -1px rgb(0 0 0 / 0.45);
+  --shadow-raised: 0 12px 32px -16px rgb(0 0 0 / 0.7);
+  --shadow-overlay: 0 24px 60px -24px rgb(0 0 0 / 0.8);
+
+  color-scheme: dark;
+}
+
+html.dark body {
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+}
+
+/* Sedikit gelapkan gradient navy sidebar di mode gelap agar tak menyilaukan. */
+html.dark .gradient-navy {
+  background: linear-gradient(135deg, #070B18 0%, #0F1633 55%, #1B245C 100%);
+}
+
+/* =====================================================================
+   MODE TERPASANG (standalone)
+   Saat dibuka dari layar utama tidak ada tombol "kembali" milik browser,
+   sehingga elemen yang mengandalkan navigasi browser perlu disembunyikan
+   atau diberi jarak aman.
+   ===================================================================== */
+@media (display-mode: standalone), (display-mode: window-controls-overlay) {
+  /* Seret-untuk-menyegarkan tidak ada di mode terpasang; matikan pantulan
+     berlebih agar terasa seperti aplikasi asli. */
+  body { overscroll-behavior-y: none; }
+}

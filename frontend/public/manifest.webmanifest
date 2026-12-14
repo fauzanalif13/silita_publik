@@ -1,0 +1,79 @@
+{
+  "id": "/?source=pwa",
+  "name": "SILITA — Sistem Informasi Internal Lingkup Tamalanrea",
+  "short_name": "SILITA",
+  "description": "Dashboard internal Kecamatan Tamalanrea: persuratan, kearsipan, kepegawaian, dan CMS website.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "/dashboard?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0F172A",
+  "theme_color": "#141E66",
+  "categories": ["government", "productivity", "business"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/logo-kct.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Buku Surat",
+      "short_name": "Buku Surat",
+      "description": "Daftar nomor surat keluar",
+      "url": "/dashboard/nomor-surat?source=pwa",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Registrasi Surat Keluar",
+      "short_name": "Registrasi",
+      "description": "Ambil nomor surat keluar baru",
+      "url": "/dashboard/nomor-surat/registrasi?source=pwa",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Notifikasi",
+      "short_name": "Notifikasi",
+      "description": "Riwayat notifikasi SILITA",
+      "url": "/dashboard/notifikasi/semua?source=pwa",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Kalender Kegiatan",
+      "short_name": "Kalender",
+      "description": "Agenda kegiatan kecamatan",
+      "url": "/dashboard/kalender?source=pwa",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

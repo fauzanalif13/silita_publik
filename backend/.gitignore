@@ -1,0 +1,3 @@
+# Binary hasil go build — jangan di-commit
+/server
+.env
